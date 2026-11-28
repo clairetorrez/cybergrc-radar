@@ -1,61 +1,6 @@
 {
-  "lastChecked": "2026-11-28T00:02:24Z",
+  "lastChecked": "2026-11-28T22:29:55Z",
   "decisions": [
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/charlotte",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/chicago",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/greatercincinnati",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/greaterhouston",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/illowa",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/lasvegas",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/minnesota",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/newengland",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/usscholarships/northtexas",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/a/page/ISACAfoundation/usscholarships/northtexas",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/a/page/ISACAfoundation/usscholarships/sandiego",
-      "status": "fetch_failed",
-      "reason": "HTTPError"
-    },
     {
       "url": "https://nextciso.freshteam.com/jobs/jZcYvZ_jIVVm/nextciso-junior-grc-analyst-remote",
       "status": "withheld",
