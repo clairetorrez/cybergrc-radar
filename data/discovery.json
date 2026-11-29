@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-11-28T22:29:54Z",
+  "lastChecked": "2026-11-29T22:40:28Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -854,7 +854,7 @@
       "evidence": "Official job posting for Summer 2027; Niles, Illinois on-site. Application and current status must be checked with employer.",
       "priceHint": "Paid; amount not listed",
       "score": 82,
-      "lastChecked": "2026-11-28T22:29:37Z",
+      "lastChecked": "2026-11-29T22:40:13Z",
       "linkStatus": 200
     },
     {
@@ -879,7 +879,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-11-28T22:29:38Z",
+      "lastChecked": "2026-11-29T22:40:13Z",
       "linkStatus": 403
     },
     {
@@ -966,7 +966,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-11-28T22:29:38Z",
+      "lastChecked": "2026-11-29T22:40:13Z",
       "linkStatus": 403
     },
     {
@@ -1746,8 +1746,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28T22:29:51Z",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29T22:40:24Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -2023,8 +2023,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-28",
-      "lastChecked": "2026-11-28T22:29:49Z",
+      "lastSeen": "2026-11-29",
+      "lastChecked": "2026-11-29T22:40:23Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
