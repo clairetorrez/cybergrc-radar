@@ -610,6 +610,90 @@
       "url": "https://devblogs.microsoft.com/cosmosdb/chatgpt-runs-on-azure-cosmos-db-prove-you-can-build-whats-next/",
       "group": "Cloud security",
       "mode": "watch"
+    },
+    {
+      "name": "PECB via Reconn promotion",
+      "url": "https://reconn.io/pages/pecb-black-friday-deals",
+      "group": "GRC and ISO",
+      "mode": "watch"
+    },
+    {
+      "name": "TCM Security promotion",
+      "url": "https://tcm-sec.com/black-friday-deals/",
+      "group": "Security training",
+      "mode": "watch"
+    },
+    {
+      "name": "New Horizons promotion",
+      "url": "https://www.newhorizons.com/black-friday-sale",
+      "group": "Security training",
+      "mode": "watch"
+    },
+    {
+      "name": "Training Camp promotion",
+      "url": "https://trainingcamp.com/security-plus-giveaway-2026/",
+      "group": "Security certifications",
+      "mode": "watch"
+    },
+    {
+      "name": "OffSec promotion",
+      "url": "https://help.offsec.com/hc/en-us/articles/55136230098196-Course-Cert-Exam-Bundle-Limited-Time-Offer-FAQ",
+      "group": "Security certifications",
+      "mode": "watch"
+    },
+    {
+      "name": "Linux Foundation promotion",
+      "url": "https://training.linuxfoundation.org/cyber-week-2026/",
+      "group": "Cloud security",
+      "mode": "watch"
+    },
+    {
+      "name": "CloudBreach promotion",
+      "url": "https://cloudbreach.io/blackfriday",
+      "group": "Cloud security",
+      "mode": "watch"
+    },
+    {
+      "name": "GenAI Security Lab promotion",
+      "url": "https://genaisecuritylab.com/pricing",
+      "group": "AI governance",
+      "mode": "watch"
+    },
+    {
+      "name": "CISO Network Academy promotion",
+      "url": "https://cisonetwork.com/academy",
+      "group": "IT audit and GRC",
+      "mode": "watch"
+    },
+    {
+      "name": "Modern Security promotion",
+      "url": "https://www.modernsecurity.io/",
+      "group": "AI governance",
+      "mode": "watch"
+    },
+    {
+      "name": "GIAC promotion",
+      "url": "https://www.giac.org/",
+      "group": "Security certifications",
+      "mode": "watch"
+    },
+    {
+      "name": "CyberWarFare Labs promotion",
+      "url": "https://www.cyberwarfare.live/",
+      "group": "Security training",
+      "mode": "watch"
+    },
+    {
+      "name": "CertFirst promotion",
+      "url": "https://certfirst.com/black-friday-special-sale/",
+      "group": "Security training",
+      "mode": "watch"
+    },
+    {
+      "name": "ISACA promotion",
+      "url": "https://www.isaca.org/membership/student-hub",
+      "group": "IT audit and GRC",
+      "mode": "watch"
     }
   ],
   "curation": {
