@@ -419,6 +419,364 @@
       "publicationStatus": "active",
       "featured": false,
       "score": 90
+    },
+    {
+      "id": "curated-reconn-nov-2026",
+      "title": "PECB via Reconn: ISO 27001 and ISO 42001 certification packages",
+      "provider": "PECB via Reconn",
+      "category": "GRC and ISO",
+      "kind": "Discount",
+      "price": "$100–$250 off",
+      "description": "Eligible PECB course bundles, including lead auditor and implementer; work email waitlist; exams included in qualifying packages.",
+      "eligibility": "Eligible PECB course bundles, including lead auditor and implementer; work email waitlist; exams included in qualifying packages.",
+      "deadline": "2026-11-30",
+      "dateLabel": "Ends 2026-11-30",
+      "frameworks": [
+        "GRC and ISO"
+      ],
+      "tags": [
+        "Discount",
+        "Limited time"
+      ],
+      "source": "https://reconn.io/pages/pecb-black-friday-deals",
+      "verifiedOn": "2026-11-24",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": true,
+      "score": 95
+    },
+    {
+      "id": "curated-tcm-nov-2026",
+      "title": "TCM Security: Black Friday certification and training sale",
+      "provider": "TCM Security",
+      "category": "Security training",
+      "kind": "Discount",
+      "price": "20% off certifications; 50% off first Academy payment",
+      "description": "Eligible certifications, learning paths and live training; subscription discount applies to first payment only.",
+      "eligibility": "Eligible certifications, learning paths and live training; subscription discount applies to first payment only.",
+      "deadline": "2026-11-30",
+      "dateLabel": "Ends 2026-11-30",
+      "frameworks": [
+        "Security training"
+      ],
+      "tags": [
+        "Discount",
+        "Limited time"
+      ],
+      "source": "https://tcm-sec.com/black-friday-deals/",
+      "verifiedOn": "2026-11-24",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": true,
+      "score": 90
+    },
+    {
+      "id": "curated-newhorizons-nov-2026",
+      "title": "New Horizons: Black Friday instructor-led training",
+      "provider": "New Horizons",
+      "category": "Security training",
+      "kind": "Discount",
+      "price": "20% off",
+      "description": "Code BLACKFRIDAY20; eligible classes; Security+ exam voucher extra; ends 11:59 PM ET.",
+      "eligibility": "Code BLACKFRIDAY20; eligible classes; Security+ exam voucher extra; ends 11:59 PM ET.",
+      "deadline": "2026-11-30",
+      "dateLabel": "Ends 2026-11-30",
+      "frameworks": [
+        "Security training"
+      ],
+      "tags": [
+        "Discount",
+        "Limited time"
+      ],
+      "source": "https://www.newhorizons.com/black-friday-sale",
+      "verifiedOn": "2026-11-24",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": false,
+      "score": 75
+    },
+    {
+      "id": "curated-trainingcamp-nov-2026",
+      "title": "Training Camp: Security+ exam voucher giveaway",
+      "provider": "Training Camp",
+      "category": "Security certifications",
+      "kind": "Giveaway",
+      "price": "$439 potential prize value",
+      "description": "US residents 18+; no purchase necessary; one winner, not a guaranteed voucher.",
+      "eligibility": "US residents 18+; no purchase necessary; one winner, not a guaranteed voucher.",
+      "deadline": "2026-11-30",
+      "dateLabel": "Ends 2026-11-30",
+      "frameworks": [
+        "Security certifications"
+      ],
+      "tags": [
+        "Giveaway",
+        "Limited time"
+      ],
+      "source": "https://trainingcamp.com/security-plus-giveaway-2026/",
+      "verifiedOn": "2026-11-25",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": false,
+      "score": 65
+    },
+    {
+      "id": "curated-offsec-nov-2026",
+      "title": "OffSec: Course and certification exam bundle sale",
+      "provider": "OffSec",
+      "category": "Security certifications",
+      "kind": "Discount",
+      "price": "$250 off",
+      "description": "Nine eligible course/exam bundles including OSCP, OSAI and OSDA; individual learners; no stacking; ends 11:59 PM ET.",
+      "eligibility": "Nine eligible course/exam bundles including OSCP, OSAI and OSDA; individual learners; no stacking; ends 11:59 PM ET.",
+      "deadline": "2026-12-01",
+      "dateLabel": "Ends 2026-12-01",
+      "frameworks": [
+        "Security certifications"
+      ],
+      "tags": [
+        "Discount",
+        "Limited time"
+      ],
+      "source": "https://help.offsec.com/hc/en-us/articles/55136230098196-Course-Cert-Exam-Bundle-Limited-Time-Offer-FAQ",
+      "verifiedOn": "2026-11-25",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": true,
+      "score": 96
+    },
+    {
+      "id": "curated-linuxfoundation-nov-2026",
+      "title": "Linux Foundation: Cyber Week certification exams and bundles",
+      "provider": "Linux Foundation",
+      "category": "Cloud security",
+      "kind": "Discount",
+      "price": "50–65% off eligible products",
+      "description": "SAIA $125, CKNE about $223; eligible individual exams code BFCM26CC; Kubestronaut bundles code BFCM26K8S.",
+      "eligibility": "SAIA $125, CKNE about $223; eligible individual exams code BFCM26CC; Kubestronaut bundles code BFCM26K8S.",
+      "deadline": "2026-12-04",
+      "dateLabel": "Ends 2026-12-04",
+      "frameworks": [
+        "Cloud security"
+      ],
+      "tags": [
+        "Discount",
+        "Limited time"
+      ],
+      "source": "https://training.linuxfoundation.org/cyber-week-2026/",
+      "verifiedOn": "2026-11-28",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": true,
+      "score": 98
+    },
+    {
+      "id": "curated-cloudbreach-nov-2026",
+      "title": "CloudBreach: Cloud security training and certification sale",
+      "provider": "CloudBreach",
+      "category": "Cloud security",
+      "kind": "Discount",
+      "price": "30% off; Azure package from $349",
+      "description": "Code BlackFriday26; eligible course plans; practical exam included; ends 1:59 PM Pacific.",
+      "eligibility": "Code BlackFriday26; eligible course plans; practical exam included; ends 1:59 PM Pacific.",
+      "deadline": "2026-12-07",
+      "dateLabel": "Ends 2026-12-07",
+      "frameworks": [
+        "Cloud security"
+      ],
+      "tags": [
+        "Discount",
+        "Limited time"
+      ],
+      "source": "https://cloudbreach.io/blackfriday",
+      "verifiedOn": "2026-11-26",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": true,
+      "score": 90
+    },
+    {
+      "id": "curated-genai-nov-2026",
+      "title": "GenAI Security Lab: AI security certification launch and student pricing",
+      "provider": "GenAI Security Lab",
+      "category": "AI governance",
+      "kind": "Discount",
+      "price": "GSCP $199; GSCE $399; student $119.40/$239.40",
+      "description": "Student pricing requires eligible school email; exams sold separately; free introductory labs do not include exam.",
+      "eligibility": "Student pricing requires eligible school email; exams sold separately; free introductory labs do not include exam.",
+      "deadline": "2026-12-24",
+      "dateLabel": "Ends 2026-12-24",
+      "frameworks": [
+        "AI governance"
+      ],
+      "tags": [
+        "Discount",
+        "Limited time"
+      ],
+      "source": "https://genaisecuritylab.com/pricing",
+      "verifiedOn": "2026-11-22",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": false,
+      "score": 87
+    },
+    {
+      "id": "curated-cisonetwork-nov-2026",
+      "title": "CISO Network Academy: Free cybersecurity leadership micro-credentials",
+      "provider": "CISO Network Academy",
+      "category": "IT audit and GRC",
+      "kind": "Free training",
+      "price": "$0 micro-credentials",
+      "description": "Scenario-based assessments; emerging micro-credentials, not established professional certification exams; no published deadline.",
+      "eligibility": "Scenario-based assessments; emerging micro-credentials, not established professional certification exams; no published deadline.",
+      "dateLabel": "No confirmed expiration; check provider",
+      "frameworks": [
+        "IT audit and GRC"
+      ],
+      "tags": [
+        "Free training",
+        "Availability check"
+      ],
+      "source": "https://cisonetwork.com/academy",
+      "verifiedOn": "2026-11-25",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "active",
+      "featured": false,
+      "score": 80
+    },
+    {
+      "id": "curated-modernsecurity-nov-2026",
+      "title": "Modern Security: AI security training promotion",
+      "provider": "Modern Security",
+      "category": "AI governance",
+      "kind": "Discount",
+      "price": "20% off advertised",
+      "description": "Code msec-bf20; completion certificate, not a professional exam; conflicting list prices and no confirmed expiration.",
+      "eligibility": "Code msec-bf20; completion certificate, not a professional exam; conflicting list prices and no confirmed expiration.",
+      "dateLabel": "No confirmed expiration; check provider",
+      "frameworks": [
+        "AI governance"
+      ],
+      "tags": [
+        "Discount",
+        "Availability check"
+      ],
+      "source": "https://www.modernsecurity.io/",
+      "verifiedOn": "2026-11-23",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "unconfirmed",
+      "featured": false,
+      "score": 65
+    },
+    {
+      "id": "curated-giac-nov-2026",
+      "title": "GIAC: Selected Applied Knowledge certification and preparation sale",
+      "provider": "GIAC",
+      "category": "Security certifications",
+      "kind": "Discount",
+      "price": "30% off selected products",
+      "description": "Selected products only; individual exam prices, exclusions and expiration not confirmed.",
+      "eligibility": "Selected products only; individual exam prices, exclusions and expiration not confirmed.",
+      "dateLabel": "No confirmed expiration; check provider",
+      "frameworks": [
+        "Security certifications"
+      ],
+      "tags": [
+        "Discount",
+        "Availability check"
+      ],
+      "source": "https://www.giac.org/",
+      "verifiedOn": "2026-11-26",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "unconfirmed",
+      "featured": false,
+      "score": 85
+    },
+    {
+      "id": "curated-cwl-nov-2026",
+      "title": "CyberWarFare Labs: Selected Black Friday learning offers",
+      "provider": "CyberWarFare Labs",
+      "category": "Security training",
+      "kind": "Discount",
+      "price": "50% off selected offers",
+      "description": "Specific eligible products and expiration unconfirmed; free certification claims not verified.",
+      "eligibility": "Specific eligible products and expiration unconfirmed; free certification claims not verified.",
+      "dateLabel": "No confirmed expiration; check provider",
+      "frameworks": [
+        "Security training"
+      ],
+      "tags": [
+        "Discount",
+        "Availability check"
+      ],
+      "source": "https://www.cyberwarfare.live/",
+      "verifiedOn": "2026-11-26",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "unconfirmed",
+      "featured": false,
+      "score": 60
+    },
+    {
+      "id": "curated-certfirst-nov-2026",
+      "title": "CertFirst: CompTIA training bonus with qualifying bundle",
+      "provider": "CertFirst",
+      "category": "Security training",
+      "kind": "Discount",
+      "price": "Six months training; advertised $995+ value",
+      "description": "First 100 qualifying purchasers; paid bundle required; no calendar deadline or remaining quantity confirmed.",
+      "eligibility": "First 100 qualifying purchasers; paid bundle required; no calendar deadline or remaining quantity confirmed.",
+      "dateLabel": "No confirmed expiration; check provider",
+      "frameworks": [
+        "Security training"
+      ],
+      "tags": [
+        "Discount",
+        "Availability check"
+      ],
+      "source": "https://certfirst.com/black-friday-special-sale/",
+      "verifiedOn": "2026-11-25",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "unconfirmed",
+      "featured": false,
+      "score": 55
+    },
+    {
+      "id": "curated-isaca-nov-2026",
+      "title": "ISACA: Student Summit membership discount",
+      "provider": "ISACA",
+      "category": "IT audit and GRC",
+      "kind": "Discount",
+      "price": "$10 off student membership",
+      "description": "Eligible student nonmembers; code MEMSTUSUMMIT27; regular student dues $25; not an exam voucher; no published expiration.",
+      "eligibility": "Eligible student nonmembers; code MEMSTUSUMMIT27; regular student dues $25; not an exam voucher; no published expiration.",
+      "dateLabel": "No confirmed expiration; check provider",
+      "frameworks": [
+        "IT audit and GRC"
+      ],
+      "tags": [
+        "Discount",
+        "Availability check"
+      ],
+      "source": "https://www.isaca.org/membership/student-hub",
+      "verifiedOn": "2026-11-28",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "prior_provider_page_review",
+      "publicationStatus": "unconfirmed",
+      "featured": false,
+      "score": 65
     }
   ],
   "inactive": [],
