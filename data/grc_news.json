@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "items": [
     {
-      "title": "How Operationalizing AI Governance Helps Securely Scale Enterprise AI Adoption",
-      "source": "Cloud Security Alliance",
-      "date": "2026-11-17",
+      "title": "7 AI Questions Making the Rounds in Boardrooms & C-Suites",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-11-30",
       "category": "AI governance",
-      "url": "https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption"
+      "url": "https://www.corporatecomplianceinsights.com/ai-questions-making-rounds-boardrooms/"
     },
     {
       "title": "AI Governance Is Cloud Governance: From Posture to Proof",
@@ -14,6 +14,13 @@
       "date": "2026-11-16",
       "category": "AI governance",
       "url": "https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof"
+    },
+    {
+      "title": "How Operationalizing AI Governance Helps Securely Scale Enterprise AI Adoption",
+      "source": "Cloud Security Alliance",
+      "date": "2026-11-17",
+      "category": "AI governance",
+      "url": "https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption"
     },
     {
       "title": "AI Governance Isn't a Chore Problem. It's an Architecture Problem.",
@@ -28,14 +35,6 @@
       "date": "2026-11-04",
       "category": "AI governance",
       "url": "https://www.globenewswire.com/news-release/2026/11/04/3395334/0/en/modelop-unveils-industry-first-full-stack-ai-policy-enforcement-with-nvidia-openshell.html"
-    },
-    {
-      "title": "FedRAMP automation framework emphasizes machine-readable evidence",
-      "source": "FedRAMP",
-      "date": "2026-11-12",
-      "dateType": "Reviewed",
-      "category": "Federal",
-      "url": "https://preview.fedramp.gov/2026/authority/m-24-15/automation/"
     }
   ]
 }

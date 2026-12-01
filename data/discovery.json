@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-11-29T22:40:28Z",
+  "lastChecked": "2026-12-01T06:52:19Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -61,8 +61,9 @@
     },
     {
       "name": "Amazon Student Programs",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "candidates": 0,
+      "error": "Redirect outside configured source hosts"
     },
     {
       "name": "Apprenti Cybersecurity Apprenticeship",
@@ -85,6 +86,11 @@
       "candidates": 0
     },
     {
+      "name": "CISO Network Academy promotion",
+      "ok": true,
+      "candidates": 1
+    },
+    {
       "name": "CSA Cyber Monday 2026 Promotion",
       "ok": true,
       "candidates": 2
@@ -92,7 +98,7 @@
     {
       "name": "CSA Virtual Events",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "name": "California Apprenti Registered Program",
@@ -105,7 +111,17 @@
       "candidates": 12
     },
     {
+      "name": "CertFirst promotion",
+      "ok": true,
+      "candidates": 4
+    },
+    {
       "name": "Cloud Security Alliance",
+      "ok": true,
+      "candidates": 1
+    },
+    {
+      "name": "CloudBreach promotion",
       "ok": true,
       "candidates": 2
     },
@@ -127,6 +143,11 @@
     },
     {
       "name": "CyberUp Apprenticeship",
+      "ok": true,
+      "candidates": 1
+    },
+    {
+      "name": "CyberWarFare Labs promotion",
       "ok": true,
       "candidates": 1
     },
@@ -156,6 +177,11 @@
       "candidates": 4
     },
     {
+      "name": "GIAC promotion",
+      "ok": true,
+      "candidates": 4
+    },
+    {
       "name": "GRC Engineering Club Academy",
       "ok": true,
       "candidates": 1
@@ -179,6 +205,11 @@
       "name": "GRC Engineering Club Student Offers",
       "ok": true,
       "candidates": 2
+    },
+    {
+      "name": "GenAI Security Lab promotion",
+      "ok": true,
+      "candidates": 1
     },
     {
       "name": "GitHub Good First Issues",
@@ -257,6 +288,11 @@
       "candidates": 8
     },
     {
+      "name": "ISACA promotion",
+      "ok": true,
+      "candidates": 10
+    },
+    {
       "name": "ISC2 AI Security Pilot",
       "ok": true,
       "candidates": 2
@@ -275,6 +311,11 @@
       "name": "Linux Foundation Training",
       "ok": true,
       "candidates": 1
+    },
+    {
+      "name": "Linux Foundation promotion",
+      "ok": true,
+      "candidates": 4
     },
     {
       "name": "Lockheed Martin Careers",
@@ -325,6 +366,12 @@
       "candidates": 0
     },
     {
+      "name": "Modern Security promotion",
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "name": "NIST NICE Cybersecurity Apprenticeships",
       "ok": true,
       "candidates": 0
@@ -346,6 +393,11 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "name": "New Horizons promotion",
+      "ok": true,
+      "candidates": 3
+    },
+    {
       "name": "NextCISO GRC Internship",
       "ok": true,
       "candidates": 2
@@ -354,6 +406,12 @@
       "name": "OWASP Projects",
       "ok": true,
       "candidates": 0
+    },
+    {
+      "name": "OffSec promotion",
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "OpenClassrooms Apprenticeships",
@@ -380,6 +438,11 @@
       "name": "PECB Skills",
       "ok": true,
       "candidates": 0
+    },
+    {
+      "name": "PECB via Reconn promotion",
+      "ok": true,
+      "candidates": 4
     },
     {
       "name": "Pearson VUE Exam Retake Offers",
@@ -468,6 +531,11 @@
       "candidates": 0
     },
     {
+      "name": "TCM Security promotion",
+      "ok": true,
+      "candidates": 2
+    },
+    {
       "name": "TPRA Open Meetings",
       "ok": true,
       "candidates": 0
@@ -481,6 +549,11 @@
       "name": "Third Party Risk Association Certificate Programs",
       "ok": true,
       "candidates": 1
+    },
+    {
+      "name": "Training Camp promotion",
+      "ok": true,
+      "candidates": 2
     },
     {
       "name": "TryHackMe Cyber Trials",
@@ -516,8 +589,60 @@
       "candidates": 0
     }
   ],
-  "newLeads": 0,
+  "newLeads": 2,
   "leads": [
+    {
+      "id": "09d56663a47262622c",
+      "title": "15% off for students learning to breach the cloud.",
+      "source": "CloudBreach promotion",
+      "url": "https://cloudbreach.io/studentdiscount",
+      "category": "Discounts & vouchers",
+      "topics": [
+        "Cloud security"
+      ],
+      "group": "Cloud security",
+      "status": "needs_review",
+      "score": 81,
+      "why": [
+        "Discount signal",
+        "GRC focus: Cloud security",
+        "Targeted source watch"
+      ],
+      "evidence": "CloudBreach offers a 15% student discount on all offensive cloud security courses.",
+      "priceHint": "15% off",
+      "deadlineHint": null,
+      "publishedAt": null,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "lastChecked": "2026-12-01T06:52:16Z",
+      "fingerprint": "e342a228723f211c27",
+      "verified": false,
+      "reviewRequired": true
+    },
+    {
+      "id": "936f3587ad4dc1106f",
+      "title": "Welcome to the ISACA Student Hub",
+      "source": "ISACA promotion",
+      "url": "https://www.isaca.org/membership/student-hub",
+      "category": "Other opportunities",
+      "topics": [],
+      "group": "IT audit and GRC",
+      "status": "needs_review",
+      "score": 55,
+      "why": [
+        "Targeted source watch"
+      ],
+      "evidence": "Join today Earn free CPE Browse chapters Volunteer Join today Earn free CPE Browse chapters Volunteer Personalize your Experience Update",
+      "priceHint": "Not confirmed",
+      "deadlineHint": null,
+      "publishedAt": null,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "lastChecked": "2026-12-01T06:52:15Z",
+      "fingerprint": "33d6133b452640ff24",
+      "verified": false,
+      "reviewRequired": true
+    },
     {
       "id": "84b1131ac2fe36e26d",
       "title": "ISACA Chicago Chapter Scholarship",
@@ -854,7 +979,7 @@
       "evidence": "Official job posting for Summer 2027; Niles, Illinois on-site. Application and current status must be checked with employer.",
       "priceHint": "Paid; amount not listed",
       "score": 82,
-      "lastChecked": "2026-11-29T22:40:13Z",
+      "lastChecked": "2026-12-01T06:52:02Z",
       "linkStatus": 200
     },
     {
@@ -879,7 +1004,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-11-29T22:40:13Z",
+      "lastChecked": "2026-12-01T06:52:02Z",
       "linkStatus": 403
     },
     {
@@ -966,7 +1091,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-11-29T22:40:13Z",
+      "lastChecked": "2026-12-01T06:52:02Z",
       "linkStatus": 403
     },
     {
@@ -1055,7 +1180,7 @@
       "category": "Training",
       "topics": [],
       "group": "Volunteer",
-      "status": "not_seen_today",
+      "status": "needs_review",
       "score": 55,
       "why": [
         "Targeted source watch"
@@ -1065,8 +1190,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22T22:51:35Z",
+      "lastSeen": "2026-12-01",
+      "lastChecked": "2026-12-01T06:52:17Z",
       "fingerprint": "d3adc0ea30de01441c",
       "verified": false,
       "reviewRequired": true
@@ -1228,28 +1353,25 @@
     },
     {
       "id": "cb0d24cf9702c3dccf",
-      "title": "CSA Cyber Monday 2026, 50% off online training and certificate exams",
-      "source": "Cloud Security Alliance",
+      "title": "50% Off All Training & Exams Today Only",
+      "source": "CSA Cyber Monday 2026 Promotion",
       "url": "https://cloudsecurityalliance.org/p/cyber-monday-2026",
-      "category": "Upcoming 50% exam and training discount",
-      "topics": [
-        "Cloud security",
-        "AI governance"
-      ],
-      "group": "Research intake",
-      "status": "pending_verification",
+      "category": "Discounts & vouchers",
+      "topics": [],
+      "group": "Cloud security and AI governance",
+      "status": "expired",
       "score": 55,
       "why": [
         "Discount signal"
       ],
-      "evidence": "Officially confirmed: November 30 only, 50% off CSA Training and CSA Exams purchases including CCSK, CCZT and TAISE; excludes instructor-led and team training. Waitlist for code. UPCOMING, not redeemable yet.",
-      "priceHint": "50% off on November 30",
-      "deadlineHint": "2026-11-30",
+      "evidence": "How do I receive the Cyber Monday discount code?",
+      "priceHint": "50% Off",
+      "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-12",
-      "lastChecked": "2026-11-10T00:15:22Z",
-      "fingerprint": "9be374a5f2f0f26d7a",
+      "lastSeen": "2026-12-01",
+      "lastChecked": "2026-12-01T06:52:14Z",
+      "fingerprint": "fee9008380c270efaa",
       "verified": false,
       "reviewRequired": true
     },
@@ -1746,8 +1868,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29T22:40:24Z",
+      "lastSeen": "2026-12-01",
+      "lastChecked": "2026-12-01T06:52:15Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -1938,7 +2060,7 @@
       "category": "Other opportunities",
       "topics": [],
       "group": "Volunteer",
-      "status": "not_seen_today",
+      "status": "needs_review",
       "score": 55,
       "why": [
         "Targeted source watch"
@@ -1948,8 +2070,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-22",
-      "lastChecked": "2026-11-22T22:51:34Z",
+      "lastSeen": "2026-12-01",
+      "lastChecked": "2026-12-01T06:52:17Z",
       "fingerprint": "535a2129fe5fa2ab1a",
       "verified": false,
       "reviewRequired": true
@@ -2023,8 +2145,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-29",
-      "lastChecked": "2026-11-29T22:40:23Z",
+      "lastSeen": "2026-12-01",
+      "lastChecked": "2026-12-01T06:52:13Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true

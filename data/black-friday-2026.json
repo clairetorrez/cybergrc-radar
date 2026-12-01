@@ -85,7 +85,8 @@
       "verifiedOn": "2026-11-16",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-aa62f0980e5706",
@@ -101,7 +102,8 @@
       "verifiedOn": "2026-11-23",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-6f28c52c23e75d",
@@ -194,7 +196,7 @@
       "provider": "GenAI Security Lab",
       "title": "200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps",
       "category": "Labs & platforms",
-      "price": "40% off the 4-Month Pass and the first year of the yearly plan",
+      "price": "Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan.",
       "code": "",
       "details": "Auto-applied, ends Nov 30. Discounts don't stack: you get the larger one. 7-day money-back guarantee.",
       "frameworks": [],
@@ -203,7 +205,7 @@
       "verifiedOn": "2026-11-24",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-11-30"
+      "deadline": "2026-12-07"
     },
     {
       "id": "black-friday-2026-6912146086afc2",
@@ -314,7 +316,8 @@
       "verifiedOn": "2026-11-16",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-f9a304a041d7b7",
@@ -346,7 +349,8 @@
       "verifiedOn": "2026-11-16",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-8078cd29cb38ad",
@@ -362,7 +366,8 @@
       "verifiedOn": "2026-11-21",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-80493697fff103",
@@ -405,7 +410,8 @@
       "startDate": "2026-11-23",
       "deadline": "2026-11-30",
       "startAt": "2026-11-23T00:00:00Z",
-      "endAt": "2026-12-01T00:00:00Z"
+      "endAt": "2026-12-01T00:00:00Z",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-37ed3a1b9cb128",
@@ -433,7 +439,8 @@
       "verifiedOn": "2026-11-16",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-29c8304a9d963c",
@@ -516,7 +523,8 @@
       "verifiedOn": "2026-11-19",
       "verification": "vendor",
       "startDate": "2026-11-21",
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-235f14c868cff9",
@@ -546,7 +554,8 @@
       "verifiedOn": "2026-11-23",
       "verification": "vendor",
       "startDate": "2026-11-16",
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-d3253a9ca6ec9c",
@@ -562,7 +571,8 @@
       "verifiedOn": "2026-11-27",
       "verification": "vendor",
       "startDate": "2026-11-23",
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-20b0b88218b77e",
@@ -618,7 +628,8 @@
       "verifiedOn": "2026-11-16",
       "verification": "vendor",
       "startDate": "2026-11-01",
-      "deadline": "2026-11-30"
+      "deadline": "2026-11-30",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-8284a4091dea35",
