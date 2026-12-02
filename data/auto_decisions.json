@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-01T06:52:21Z",
+  "lastChecked": "2026-12-02T13:52:52Z",
   "decisions": [
     {
       "url": "https://cloudbreach.io/studentdiscount",
@@ -8,21 +8,6 @@
     },
     {
       "url": "https://nextciso.freshteam.com/jobs/jZcYvZ_jIVVm/nextciso-junior-grc-analyst-remote",
-      "status": "withheld",
-      "reason": "insufficient_offer_evidence"
-    },
-    {
-      "url": "https://www.isaca.org/enterprise/training-and-credentialing/audiences-and-needs",
-      "status": "withheld",
-      "reason": "insufficient_offer_evidence"
-    },
-    {
-      "url": "https://www.isaca.org/membership/student-hub",
-      "status": "withheld",
-      "reason": "insufficient_offer_evidence"
-    },
-    {
-      "url": "https://www.isaca.org/training-and-events/training-topics/featured-training",
       "status": "withheld",
       "reason": "insufficient_offer_evidence"
     }
