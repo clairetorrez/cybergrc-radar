@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-03T18:09:32Z",
+  "lastChecked": "2026-12-04T23:15:27Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -68,7 +68,7 @@
     {
       "name": "Apprenti Cybersecurity Apprenticeship",
       "ok": true,
-      "candidates": 5
+      "candidates": 1
     },
     {
       "name": "Apprenticeship USA",
@@ -244,15 +244,13 @@
     },
     {
       "name": "ISACA Cybersecurity Month Scholarship",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 12
     },
     {
       "name": "ISACA Digital Trust Scholarship",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 12
     },
     {
       "name": "ISACA Foundation",
@@ -261,21 +259,18 @@
     },
     {
       "name": "ISACA North Texas Scholarship",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 12
     },
     {
       "name": "ISACA San Diego Scholarship",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 12
     },
     {
       "name": "ISACA Scholarship Directory",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 12
     },
     {
       "name": "ISACA Training Offers",
@@ -324,15 +319,13 @@
     },
     {
       "name": "Mastermind Assurance Course Listings",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 1
     },
     {
       "name": "Mastermind Assurance ISO Auditor Catalog",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 0
     },
     {
       "name": "Microsoft Applied Skills",
@@ -367,9 +360,8 @@
     },
     {
       "name": "Modern Security promotion",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 1
     },
     {
       "name": "NIST NICE Cybersecurity Apprenticeships",
@@ -388,9 +380,8 @@
     },
     {
       "name": "National Cybersecurity Alliance Scholarship",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "candidates": 12
     },
     {
       "name": "New Horizons promotion",
@@ -613,8 +604,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-03",
-      "lastChecked": "2026-12-03T18:09:26Z",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04T23:15:22Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -962,7 +953,7 @@
       "id": "opportunity-c8tn3ecvrc",
       "firstSeen": "2026-11-12",
       "lastSeen": "2026-11-12",
-      "status": "needs_review",
+      "status": "expired",
       "verified": false,
       "reviewRequired": true,
       "group": "Employer and program research",
@@ -976,11 +967,11 @@
         "Audit",
         "Internship"
       ],
-      "evidence": "Official job posting for Summer 2027; Niles, Illinois on-site. Application and current status must be checked with employer.",
+      "evidence": "Employer application returned HTTP 410 on 2026-12-04. Check employer careers page for new openings.",
       "priceHint": "Paid; amount not listed",
       "score": 82,
-      "lastChecked": "2026-12-03T18:09:07Z",
-      "linkStatus": 200
+      "lastChecked": "2026-12-04T23:15:08Z",
+      "linkStatus": 410
     },
     {
       "id": "opportunity-w4s2s428df",
@@ -1004,7 +995,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-03T18:09:07Z",
+      "lastChecked": "2026-12-04T23:15:08Z",
       "linkStatus": 403
     },
     {
@@ -1091,7 +1082,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-03T18:09:07Z",
+      "lastChecked": "2026-12-04T23:15:08Z",
       "linkStatus": 403
     },
     {
@@ -1364,14 +1355,14 @@
       "why": [
         "Discount signal"
       ],
-      "evidence": "How do I receive the Cyber Monday discount code?",
+      "evidence": "Can I use the Cyber Monday discount code on m",
       "priceHint": "50% Off",
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-03",
-      "lastChecked": "2026-12-03T18:09:23Z",
-      "fingerprint": "fee9008380c270efaa",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04T23:15:20Z",
+      "fingerprint": "982b08a8ca305cce76",
       "verified": false,
       "reviewRequired": true
     },
@@ -1624,7 +1615,7 @@
       "category": "Scholarships",
       "topics": [],
       "group": "Scholarships",
-      "status": "needs_recheck",
+      "status": "needs_review",
       "score": 86,
       "why": [
         "Experience or funding",
@@ -1636,8 +1627,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-27",
-      "lastChecked": "2026-11-27T00:35:13Z",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04T23:15:19Z",
       "fingerprint": "071308e8a1a066044f",
       "verified": false,
       "reviewRequired": true
@@ -1868,8 +1859,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-03",
-      "lastChecked": "2026-12-03T18:09:25Z",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04T23:15:22Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -2145,8 +2136,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-03",
-      "lastChecked": "2026-12-03T18:09:23Z",
+      "lastSeen": "2026-12-04",
+      "lastChecked": "2026-12-04T23:15:18Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
