@@ -1,13 +1,8 @@
 {
-  "lastChecked": "2026-12-04T23:15:27Z",
+  "lastChecked": "2026-12-05T22:42:44Z",
   "decisions": [
     {
       "url": "https://cloudbreach.io/studentdiscount",
-      "status": "withheld",
-      "reason": "insufficient_offer_evidence"
-    },
-    {
-      "url": "https://isaca.secure-platform.com/a/page/ISACAfoundation/aboutscholarships",
       "status": "withheld",
       "reason": "insufficient_offer_evidence"
     },

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-04T23:15:27Z",
+  "lastChecked": "2026-12-05T22:42:44Z",
   "offers": [
     {
       "id": "curated-microsoft-ignite-free-exam-2026",
@@ -785,7 +785,7 @@
     "method": "provider_page_rules",
     "minConfidence": 90,
     "statistics": {
-      "withheld": 3
+      "withheld": 2
     }
   }
 }

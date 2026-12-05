@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-04T23:15:27Z",
+  "lastChecked": "2026-12-05T22:42:43Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -68,7 +68,7 @@
     {
       "name": "Apprenti Cybersecurity Apprenticeship",
       "ok": true,
-      "candidates": 1
+      "candidates": 5
     },
     {
       "name": "Apprenticeship USA",
@@ -244,13 +244,15 @@
     },
     {
       "name": "ISACA Cybersecurity Month Scholarship",
-      "ok": true,
-      "candidates": 12
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "ISACA Digital Trust Scholarship",
-      "ok": true,
-      "candidates": 12
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "ISACA Foundation",
@@ -259,18 +261,21 @@
     },
     {
       "name": "ISACA North Texas Scholarship",
-      "ok": true,
-      "candidates": 12
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "ISACA San Diego Scholarship",
-      "ok": true,
-      "candidates": 12
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "ISACA Scholarship Directory",
-      "ok": true,
-      "candidates": 12
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "ISACA Training Offers",
@@ -319,13 +324,15 @@
     },
     {
       "name": "Mastermind Assurance Course Listings",
-      "ok": true,
-      "candidates": 1
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "Mastermind Assurance ISO Auditor Catalog",
-      "ok": true,
-      "candidates": 0
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "Microsoft Applied Skills",
@@ -360,8 +367,9 @@
     },
     {
       "name": "Modern Security promotion",
-      "ok": true,
-      "candidates": 1
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "NIST NICE Cybersecurity Apprenticeships",
@@ -380,8 +388,9 @@
     },
     {
       "name": "National Cybersecurity Alliance Scholarship",
-      "ok": true,
-      "candidates": 12
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "New Horizons promotion",
@@ -604,8 +613,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
-      "lastChecked": "2026-12-04T23:15:22Z",
+      "lastSeen": "2026-12-05",
+      "lastChecked": "2026-12-05T22:42:39Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -995,7 +1004,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-04T23:15:08Z",
+      "lastChecked": "2026-12-05T22:42:24Z",
       "linkStatus": 403
     },
     {
@@ -1082,7 +1091,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-04T23:15:08Z",
+      "lastChecked": "2026-12-05T22:42:24Z",
       "linkStatus": 403
     },
     {
@@ -1360,8 +1369,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-04",
-      "lastChecked": "2026-12-04T23:15:20Z",
+      "lastSeen": "2026-12-05",
+      "lastChecked": "2026-12-05T22:42:37Z",
       "fingerprint": "982b08a8ca305cce76",
       "verified": false,
       "reviewRequired": true
@@ -1615,7 +1624,7 @@
       "category": "Scholarships",
       "topics": [],
       "group": "Scholarships",
-      "status": "needs_review",
+      "status": "not_seen_today",
       "score": 86,
       "why": [
         "Experience or funding",
@@ -1859,8 +1868,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-04",
-      "lastChecked": "2026-12-04T23:15:22Z",
+      "lastSeen": "2026-12-05",
+      "lastChecked": "2026-12-05T22:42:39Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -2136,8 +2145,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-04",
-      "lastChecked": "2026-12-04T23:15:18Z",
+      "lastSeen": "2026-12-05",
+      "lastChecked": "2026-12-05T22:42:37Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
