@@ -474,7 +474,8 @@
       "verifiedOn": "2026-11-16",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-12-05"
+      "deadline": "2026-12-05",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-16f048dc5e8407",

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-05T22:42:43Z",
+  "lastChecked": "2026-12-06T22:46:45Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -613,8 +613,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-05",
-      "lastChecked": "2026-12-05T22:42:39Z",
+      "lastSeen": "2026-12-06",
+      "lastChecked": "2026-12-06T22:46:40Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1004,7 +1004,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-05T22:42:24Z",
+      "lastChecked": "2026-12-06T22:46:27Z",
       "linkStatus": 403
     },
     {
@@ -1091,7 +1091,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-05T22:42:24Z",
+      "lastChecked": "2026-12-06T22:46:28Z",
       "linkStatus": 403
     },
     {
@@ -1369,8 +1369,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-05",
-      "lastChecked": "2026-12-05T22:42:37Z",
+      "lastSeen": "2026-12-06",
+      "lastChecked": "2026-12-06T22:46:38Z",
       "fingerprint": "982b08a8ca305cce76",
       "verified": false,
       "reviewRequired": true
@@ -1868,8 +1868,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-05",
-      "lastChecked": "2026-12-05T22:42:39Z",
+      "lastSeen": "2026-12-06",
+      "lastChecked": "2026-12-06T22:46:40Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -2145,8 +2145,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-05",
-      "lastChecked": "2026-12-05T22:42:37Z",
+      "lastSeen": "2026-12-06",
+      "lastChecked": "2026-12-06T22:46:38Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
