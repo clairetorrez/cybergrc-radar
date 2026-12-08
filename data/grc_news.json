@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "items": [
     {
       "title": "State of Third-Party Risk Management 2026",
@@ -23,18 +23,18 @@
       "url": "https://www.corporatecomplianceinsights.com/ai-questions-making-rounds-boardrooms/"
     },
     {
-      "title": "AI Governance Is Cloud Governance: From Posture to Proof",
-      "source": "Cloud Security Alliance",
-      "date": "2026-11-16",
-      "category": "AI governance",
-      "url": "https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof"
-    },
-    {
       "title": "How Operationalizing AI Governance Helps Securely Scale Enterprise AI Adoption",
       "source": "Cloud Security Alliance",
       "date": "2026-11-17",
       "category": "AI governance",
       "url": "https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption"
+    },
+    {
+      "title": "AI Governance Is Cloud Governance: From Posture to Proof",
+      "source": "Cloud Security Alliance",
+      "date": "2026-11-16",
+      "category": "AI governance",
+      "url": "https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof"
     }
   ]
 }

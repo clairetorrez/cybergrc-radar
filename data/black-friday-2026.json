@@ -124,7 +124,8 @@
       "verifiedOn": "2026-11-21",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-12-07"
+      "deadline": "2026-12-07",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-4f641e6f03bdc6",
@@ -206,7 +207,8 @@
       "verifiedOn": "2026-11-24",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-12-07"
+      "deadline": "2026-12-07",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-6912146086afc2",
@@ -267,7 +269,8 @@
       "verifiedOn": "2026-11-17",
       "verification": "vendor",
       "startDate": "2026-11-23",
-      "deadline": "2026-12-07"
+      "deadline": "2026-12-07",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-3605f270928b83",
@@ -283,7 +286,8 @@
       "verifiedOn": "2026-11-20",
       "verification": "vendor",
       "startDate": "2026-11-20",
-      "deadline": "2026-12-07"
+      "deadline": "2026-12-07",
+      "closedBySource": true
     },
     {
       "id": "black-friday-2026-4e7cfc8a08a345",
@@ -708,7 +712,8 @@
       "verifiedOn": "2026-11-24",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-12-07"
+      "deadline": "2026-12-07",
+      "closedBySource": true
     }
   ],
   "watchlist": [
