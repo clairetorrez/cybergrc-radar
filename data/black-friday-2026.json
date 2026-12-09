@@ -196,19 +196,21 @@
     {
       "id": "black-friday-2026-747bda80621f29",
       "provider": "GenAI Security Lab",
-      "title": "200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps",
+      "title": "200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps + GSCP/GSCE certifications",
       "category": "Labs & platforms",
-      "price": "Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan.",
+      "price": "Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99",
       "code": "",
-      "details": "Auto-applied, ends Nov 30. Discounts don't stack: you get the larger one. 7-day money-back guarantee.",
-      "frameworks": [],
+      "details": "No code needed. Launch prices end Dec 31; plan prices are standing.",
+      "frameworks": [
+        "GSCP",
+        "GSCE"
+      ],
       "source": "https://genaisecuritylab.com/pricing",
       "evidence": "https://genaisecuritylab.com/pricing",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-08",
       "verification": "vendor",
       "startDate": null,
-      "deadline": "2026-12-07",
-      "closedBySource": true
+      "deadline": "2026-12-31"
     },
     {
       "id": "black-friday-2026-6912146086afc2",

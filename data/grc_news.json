@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "title": "State of Third-Party Risk Management 2026",
@@ -7,6 +7,13 @@
       "date": "2026-12-03",
       "category": "Engineering",
       "url": "https://www.corporatecomplianceinsights.com/drata-third-party-risk-management-2026/"
+    },
+    {
+      "title": "DOJ’s AI Guidance Is a Warning Shot",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-12-08",
+      "category": "AI governance",
+      "url": "https://www.corporatecomplianceinsights.com/doj-ai-guidance-warning-shot/"
     },
     {
       "title": "FedRAMP 20x in 2027: What Cloud Service Providers Need to Know",
@@ -28,13 +35,6 @@
       "date": "2026-11-17",
       "category": "AI governance",
       "url": "https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption"
-    },
-    {
-      "title": "AI Governance Is Cloud Governance: From Posture to Proof",
-      "source": "Cloud Security Alliance",
-      "date": "2026-11-16",
-      "category": "AI governance",
-      "url": "https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof"
     }
   ]
 }
