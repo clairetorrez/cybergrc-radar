@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-09T01:51:28Z",
+  "lastChecked": "2026-12-10T06:16:11Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -68,7 +68,7 @@
     {
       "name": "Apprenti Cybersecurity Apprenticeship",
       "ok": true,
-      "candidates": 1
+      "candidates": 5
     },
     {
       "name": "Apprenticeship USA",
@@ -118,7 +118,7 @@
     {
       "name": "Cloud Security Alliance",
       "ok": true,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "name": "CloudBreach promotion",
@@ -164,7 +164,7 @@
     {
       "name": "FedRAMP",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "name": "Fortinet Training",
@@ -599,24 +599,23 @@
       "url": "https://reconn.io/products/pecb-iso-42001-lead-implementer-live-online",
       "category": "Training",
       "topics": [
-        "ISO 42001",
-        "AI governance"
+        "ISO 42001"
       ],
       "group": "GRC and ISO",
       "status": "needs_recheck",
-      "score": 65,
+      "score": 60,
       "why": [
-        "GRC focus: ISO 42001, AI governance",
+        "GRC focus: ISO 42001",
         "Targeted source watch"
       ],
-      "evidence": "You learn the official PECB curriculu PECB ISO 42001 Lead Implementer | Live Online – reconn Skip to content YEAR-END",
+      "evidence": "ISO 42001 Lead Implementer Live Online | $2,499+VAT – reconn Skip to content YEAR-END DISCOUNT: PECB SELF-STUDY FROM $599 (WAS",
       "priceHint": "Not confirmed",
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09T01:51:23Z",
-      "fingerprint": "77c7182f1ff806d1b8",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10T06:15:54Z",
+      "fingerprint": "2399a43c740262b720",
       "verified": false,
       "reviewRequired": true
     },
@@ -630,20 +629,20 @@
         "ISO 22301"
       ],
       "group": "GRC and ISO",
-      "status": "needs_review",
+      "status": "needs_recheck",
       "score": 60,
       "why": [
         "GRC focus: ISO 22301",
         "Targeted source watch"
       ],
-      "evidence": "PECB ISO 22301 Lead Implementer | Live Online Training [20% OFF] – reconn Skip to content YEAR-END DISCOUNT: PECB SELF-STUDY",
+      "evidence": "ISO 22301 Lead Implementer Live Online | $2,499+VAT – reconn Skip to content YEAR-END DISCOUNT: PECB SELF-STUDY FROM $599 (WAS",
       "priceHint": "Not confirmed",
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09T01:51:23Z",
-      "fingerprint": "80f2d85898cc61ac77",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10T06:15:54Z",
+      "fingerprint": "c43b6db331cc68b805",
       "verified": false,
       "reviewRequired": true
     },
@@ -663,14 +662,14 @@
         "GRC focus: ISO 27001",
         "Targeted source watch"
       ],
-      "evidence": "You learn the offi PECB ISO 27001 Lead Implementer | Live Online – reconn Skip to content YEAR-END DISCOUNT: PECB",
+      "evidence": "ISO 27001 Lead Implementer Live Online | $2,499+VAT – reconn Skip to content YEAR-END DISCOUNT: PECB SELF-STUDY FROM $599 (WAS",
       "priceHint": "Not confirmed",
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09T01:51:23Z",
-      "fingerprint": "48baf84af85937ba81",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10T06:15:54Z",
+      "fingerprint": "aedd10e60c557c5f71",
       "verified": false,
       "reviewRequired": true
     },
@@ -696,8 +695,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09T01:51:24Z",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10T06:15:55Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1087,7 +1086,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-09T01:51:08Z",
+      "lastChecked": "2026-12-10T06:15:38Z",
       "linkStatus": 403
     },
     {
@@ -1174,7 +1173,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-09T01:51:08Z",
+      "lastChecked": "2026-12-10T06:15:39Z",
       "linkStatus": 403
     },
     {
@@ -1452,8 +1451,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09T01:51:22Z",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10T06:15:53Z",
       "fingerprint": "982b08a8ca305cce76",
       "verified": false,
       "reviewRequired": true
@@ -1951,8 +1950,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09T01:51:24Z",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10T06:15:55Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -2228,8 +2227,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-09",
-      "lastChecked": "2026-12-09T01:51:21Z",
+      "lastSeen": "2026-12-10",
+      "lastChecked": "2026-12-10T06:15:53Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
