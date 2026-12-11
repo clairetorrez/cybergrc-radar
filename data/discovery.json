@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-10T06:16:11Z",
+  "lastChecked": "2026-12-11T08:04:42Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -112,8 +112,9 @@
     },
     {
       "name": "CertFirst promotion",
-      "ok": true,
-      "candidates": 4
+      "ok": false,
+      "candidates": 0,
+      "error": "The read operation timed out"
     },
     {
       "name": "Cloud Security Alliance",
@@ -602,7 +603,7 @@
         "ISO 42001"
       ],
       "group": "GRC and ISO",
-      "status": "needs_recheck",
+      "status": "needs_review",
       "score": 60,
       "why": [
         "GRC focus: ISO 42001",
@@ -613,8 +614,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10T06:15:54Z",
+      "lastSeen": "2026-12-11",
+      "lastChecked": "2026-12-11T08:04:35Z",
       "fingerprint": "2399a43c740262b720",
       "verified": false,
       "reviewRequired": true
@@ -629,7 +630,7 @@
         "ISO 22301"
       ],
       "group": "GRC and ISO",
-      "status": "needs_recheck",
+      "status": "needs_review",
       "score": 60,
       "why": [
         "GRC focus: ISO 22301",
@@ -640,8 +641,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10T06:15:54Z",
+      "lastSeen": "2026-12-11",
+      "lastChecked": "2026-12-11T08:04:35Z",
       "fingerprint": "c43b6db331cc68b805",
       "verified": false,
       "reviewRequired": true
@@ -656,7 +657,7 @@
         "ISO 27001"
       ],
       "group": "GRC and ISO",
-      "status": "needs_recheck",
+      "status": "needs_review",
       "score": 60,
       "why": [
         "GRC focus: ISO 27001",
@@ -667,8 +668,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10T06:15:54Z",
+      "lastSeen": "2026-12-11",
+      "lastChecked": "2026-12-11T08:04:35Z",
       "fingerprint": "aedd10e60c557c5f71",
       "verified": false,
       "reviewRequired": true
@@ -695,8 +696,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10T06:15:55Z",
+      "lastSeen": "2026-12-11",
+      "lastChecked": "2026-12-11T08:04:36Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1086,7 +1087,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-10T06:15:38Z",
+      "lastChecked": "2026-12-11T08:04:12Z",
       "linkStatus": 403
     },
     {
@@ -1173,7 +1174,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-10T06:15:39Z",
+      "lastChecked": "2026-12-11T08:04:12Z",
       "linkStatus": 403
     },
     {
@@ -1451,8 +1452,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10T06:15:53Z",
+      "lastSeen": "2026-12-11",
+      "lastChecked": "2026-12-11T08:04:34Z",
       "fingerprint": "982b08a8ca305cce76",
       "verified": false,
       "reviewRequired": true
@@ -1950,8 +1951,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10T06:15:55Z",
+      "lastSeen": "2026-12-11",
+      "lastChecked": "2026-12-11T08:04:35Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -2227,8 +2228,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-10",
-      "lastChecked": "2026-12-10T06:15:53Z",
+      "lastSeen": "2026-12-11",
+      "lastChecked": "2026-12-11T08:04:34Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
