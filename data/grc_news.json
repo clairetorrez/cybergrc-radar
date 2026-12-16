@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "title": "DOJ’s AI Guidance Is a Warning Shot",
@@ -7,6 +7,13 @@
       "date": "2026-12-08",
       "category": "AI governance",
       "url": "https://www.corporatecomplianceinsights.com/doj-ai-guidance-warning-shot/"
+    },
+    {
+      "title": "Securing AI: Analysis of the Complete Security Stack with Governance and Controls",
+      "source": "Cloud Security Alliance",
+      "date": "2026-12-01",
+      "category": "Federal",
+      "url": "https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls"
     },
     {
       "title": "SOC 2 Is Getting an Update: What the Revised Trust Services Criteria Mean for Your Organization",
@@ -28,13 +35,6 @@
       "date": "2026-11-17",
       "category": "Engineering",
       "url": "https://cloudsecurityalliance.org/articles/fedramp-20x-in-2027-what-cloud-service-providers-need-to-know"
-    },
-    {
-      "title": "7 AI Questions Making the Rounds in Boardrooms & C-Suites",
-      "source": "Corporate Compliance Insights",
-      "date": "2026-11-30",
-      "category": "AI governance",
-      "url": "https://www.corporatecomplianceinsights.com/ai-questions-making-rounds-boardrooms/"
     }
   ]
 }
