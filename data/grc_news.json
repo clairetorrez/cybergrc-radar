@@ -2,13 +2,6 @@
   "updated": "2026-12-16",
   "items": [
     {
-      "title": "DOJ’s AI Guidance Is a Warning Shot",
-      "source": "Corporate Compliance Insights",
-      "date": "2026-12-08",
-      "category": "AI governance",
-      "url": "https://www.corporatecomplianceinsights.com/doj-ai-guidance-warning-shot/"
-    },
-    {
       "title": "Securing AI: Analysis of the Complete Security Stack with Governance and Controls",
       "source": "Cloud Security Alliance",
       "date": "2026-12-01",
@@ -21,6 +14,13 @@
       "date": "2026-12-10",
       "category": "Industry",
       "url": "https://cloudsecurityalliance.org/articles/soc-2-is-getting-an-update-what-the-revised-trust-services-criteria-mean-for-your-organization"
+    },
+    {
+      "title": "DOJ’s AI Guidance Is a Warning Shot",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-12-08",
+      "category": "AI governance",
+      "url": "https://www.corporatecomplianceinsights.com/doj-ai-guidance-warning-shot/"
     },
     {
       "title": "State of Third-Party Risk Management 2026",
