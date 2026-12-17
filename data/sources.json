@@ -724,6 +724,30 @@
       "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
       "group": "AI governance",
       "mode": "watch"
+    },
+    {
+      "name": "Semgrep free secure coding and AppSec training",
+      "url": "https://academy.semgrep.dev/",
+      "group": "Security certifications",
+      "mode": "watch"
+    },
+    {
+      "name": "Microsoft free scenario-based cybersecurity training",
+      "url": "https://www.microsoft.com/en/CyberGenius",
+      "group": "AI governance",
+      "mode": "watch"
+    },
+    {
+      "name": "Anthropic Framework & Foundations",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+      "group": "AI governance",
+      "mode": "watch"
+    },
+    {
+      "name": "SANS Institute free cybersecurity exercises",
+      "url": "https://www.sans.org/cyber-ranges/holiday-hack-challenge",
+      "group": "Security certifications",
+      "mode": "watch"
     }
   ],
   "curation": {

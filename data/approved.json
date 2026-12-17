@@ -930,6 +930,119 @@
       "reviewStatus": "curated_official_offer",
       "verificationMethod": "official_provider_terms_review",
       "publicationStatus": "active"
+    },
+    {
+      "id": "curated-semgrep-academy",
+      "title": "Semgrep Academy: free secure coding and AppSec training",
+      "provider": "Semgrep",
+      "category": "Security certifications",
+      "price": "$0 courses and completion certificates",
+      "description": "Learn application security fundamentals, secure development practices and code scanning through online lessons and exercises. Course completion certificates are not proctored certifications.",
+      "eligibility": "Create an Academy account; publicly available training; no purchase required for listed Academy courses.",
+      "source": "https://academy.semgrep.dev/",
+      "deadline": null,
+      "dateLabel": "Ongoing; no published end date",
+      "frameworks": [
+        "DevSecOps",
+        "AppSec",
+        "Secure coding"
+      ],
+      "tags": [
+        "Free training",
+        "Completion certificate",
+        "Hands-on"
+      ],
+      "score": 91,
+      "kind": "Free training",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-ms-cybergenius",
+      "title": "Microsoft Cyber Genius: free scenario-based cybersecurity training",
+      "provider": "Microsoft",
+      "category": "AI governance",
+      "price": "$0 online learning",
+      "description": "Two security scenarios cover ransomware, AI and data protection, with an on-demand expert session. Microsoft lists credential challenges as coming soon; no currently available credential is promised.",
+      "eligibility": "Register through the linked learning platform. Assessment availability remains to be confirmed.",
+      "source": "https://www.microsoft.com/en/CyberGenius",
+      "deadline": null,
+      "dateLabel": "On-demand learning; assessment not yet confirmed",
+      "frameworks": [
+        "AI governance",
+        "Microsoft",
+        "Security operations"
+      ],
+      "tags": [
+        "Free training",
+        "Scenario-based"
+      ],
+      "score": 90,
+      "kind": "Free training",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-anthropic-ai-fluency",
+      "title": "Anthropic AI Fluency: Framework & Foundations",
+      "provider": "Anthropic",
+      "category": "AI governance",
+      "price": "$0 course",
+      "description": "Study responsible AI collaboration, delegation, evaluation of model outputs and human oversight. The 14-lesson course lists a completion badge, not an independent certification.",
+      "eligibility": "Sign in to track progress; check current completion terms. No exam voucher.",
+      "source": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+      "deadline": null,
+      "dateLabel": "No published end date",
+      "frameworks": [
+        "Responsible AI",
+        "AI governance"
+      ],
+      "tags": [
+        "Free training",
+        "AI fluency"
+      ],
+      "score": 87,
+      "kind": "Free training",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-sans-holiday-hack-2026",
+      "title": "SANS 2026 Holiday Hack Challenge: free cybersecurity exercises",
+      "provider": "SANS Institute",
+      "category": "Security certifications",
+      "price": "$0 participation",
+      "description": "Build hands-on security skills and practice reporting findings with evidence. Submit an optional challenge report for prize consideration; a SANS course is a prize, not a guaranteed reward.",
+      "eligibility": "Open to all skill levels; submit a full or partial report for contest eligibility under the official rules.",
+      "source": "https://www.sans.org/cyber-ranges/holiday-hack-challenge",
+      "deadline": "2027-01-05",
+      "dateLabel": "Contest submissions close Jan 5, 2027 (anywhere on Earth)",
+      "frameworks": [
+        "Security operations",
+        "AI",
+        "Security reporting"
+      ],
+      "tags": [
+        "Free training",
+        "Hands-on challenge",
+        "Optional competition"
+      ],
+      "score": 92,
+      "kind": "Free training",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
     }
   ],
   "inactive": [],
