@@ -777,6 +777,159 @@
       "publicationStatus": "unconfirmed",
       "featured": false,
       "score": 65
+    },
+    {
+      "id": "curated-linuxfoundation-glide26",
+      "title": "Linux Foundation: 40% off training and certification exams",
+      "provider": "Linux Foundation",
+      "category": "Cloud security",
+      "price": "40% off; MCPA pathway $180 (was $299)",
+      "discount": "40% off",
+      "description": "Use GLIDE26 at checkout on eligible training, exams and bundles. The new Model Context Protocol Associate (MCPA) pathway includes four modules and the certification exam.",
+      "eligibility": "New individual purchases only; eligible items only; no stacking or retroactive discounts. Corporate purchases of five or more units excluded.",
+      "deadline": "2026-12-18",
+      "dateLabel": "Ends Dec 18, 2026, 23:59 UTC (3:59 PM Pacific)",
+      "frameworks": [
+        "Cloud security",
+        "AI governance",
+        "MCP",
+        "Kubernetes"
+      ],
+      "tags": [
+        "Certification exam",
+        "Training",
+        "Coupon GLIDE26",
+        "Limited time"
+      ],
+      "source": "https://training.linuxfoundation.org/december-2026-promo/",
+      "score": 98,
+      "featured": true,
+      "kind": "Discount",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active"
+    },
+    {
+      "id": "curated-ascendient-cyber30-dec-2026",
+      "title": "Ascendient Learning: 30% off eligible live IT training",
+      "provider": "Ascendient Learning",
+      "category": "Cloud security",
+      "price": "30% off full list price",
+      "discount": "30% off",
+      "description": "Apply CYBER30 to eligible public instructor-led training, including selected AWS and Microsoft security courses. This is a course discount, not an exam voucher.",
+      "eligibility": "US and Canada only; new registrations; excludes exams, vouchers, subscriptions, self-paced training and specified courses. Cannot combine with other discounts.",
+      "deadline": "2026-12-18",
+      "dateLabel": "Register by midnight Pacific, Dec 18, 2026",
+      "frameworks": [
+        "AWS",
+        "Azure",
+        "Cloud security"
+      ],
+      "tags": [
+        "Instructor-led training",
+        "Coupon CYBER30",
+        "Limited time"
+      ],
+      "source": "https://www.ascendientlearning.com/it-training/savings/cyberweek-promo",
+      "score": 85,
+      "featured": false,
+      "kind": "Discount",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active"
+    },
+    {
+      "id": "curated-trainingcamp-500tou-dec-2026",
+      "title": "Training Camp: $500 off exam preparation boot camps",
+      "provider": "Training Camp",
+      "category": "Security certifications",
+      "price": "$500 off eligible paid boot camps",
+      "discount": "$500 off",
+      "description": "Apply 500toU at checkout for participating exam-preparation courses, including advertised CISSP, CISM and Security+ classes. Review the specific course package for exam inclusion.",
+      "eligibility": "Book eligible classes by Dec 31. Check course-specific requirements and pricing.",
+      "deadline": "2026-12-31",
+      "dateLabel": "Book by Dec 31, 2026",
+      "frameworks": [
+        "CISSP",
+        "CISM",
+        "Security+"
+      ],
+      "tags": [
+        "Boot camp",
+        "Coupon 500toU",
+        "Limited time"
+      ],
+      "source": "https://trainingcamp.com/special-offers/",
+      "score": 87,
+      "featured": false,
+      "kind": "Discount",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active"
+    },
+    {
+      "id": "curated-risktide-aaism-2027",
+      "title": "Risk Tide: $300 off ISACA AAISM boot camp with exam voucher",
+      "provider": "Risk Tide",
+      "category": "AI governance",
+      "price": "$1,699 with cohort-specific code",
+      "discount": "$300 off listed $1,999 cohort price",
+      "description": "Two-day virtual AI security management preparation includes an exam voucher and a retake. January 26–27: AAISMJAN by Jan 25; February 22–23: AAISMFEB by Feb 21.",
+      "eligibility": "Choose the matching cohort and code. Check ISACA AAISM certification prerequisites separately; paid training, not a free exam.",
+      "deadline": "2027-02-21",
+      "dateLabel": "Jan code ends Jan 25; Feb code ends Feb 21, 2027",
+      "frameworks": [
+        "ISACA",
+        "AAISM",
+        "AI governance"
+      ],
+      "tags": [
+        "Boot camp",
+        "Exam voucher included",
+        "Coupon AAISMJAN",
+        "Coupon AAISMFEB"
+      ],
+      "source": "https://www.risktide.com/aaism-boot-camp",
+      "score": 90,
+      "featured": false,
+      "kind": "Discount",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active"
+    },
+    {
+      "id": "curated-github-copilot-adaptive-dec-2026",
+      "title": "GitHub Copilot: 30% off automatic Adaptive code reviews",
+      "provider": "GitHub",
+      "category": "AI governance",
+      "price": "30% off eligible code review usage charges",
+      "discount": "30% off",
+      "description": "Automatic pull request reviews at Adaptive effort qualify. Secret, dependency and license scans are now generally available. This is a paid tooling usage discount, not certification training.",
+      "eligibility": "Copilot plan and automatic Adaptive code review required. Manual reviews and other effort levels excluded. No coupon required.",
+      "deadline": "2026-12-31",
+      "dateLabel": "Ends Dec 31, 2026, 11:59 PM Pacific",
+      "frameworks": [
+        "DevSecOps",
+        "GitHub",
+        "AI governance"
+      ],
+      "tags": [
+        "Developer tooling",
+        "Code review",
+        "Limited time"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "score": 85,
+      "featured": false,
+      "kind": "Discount",
+      "verifiedOn": "2026-12-17",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active"
     }
   ],
   "inactive": [],

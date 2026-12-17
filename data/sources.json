@@ -694,6 +694,36 @@
       "url": "https://www.isaca.org/membership/student-hub",
       "group": "IT audit and GRC",
       "mode": "watch"
+    },
+    {
+      "name": "Linux Foundation current promotion",
+      "url": "https://training.linuxfoundation.org/december-2026-promo/",
+      "group": "Cloud security",
+      "mode": "watch"
+    },
+    {
+      "name": "Ascendient Learning current promotion",
+      "url": "https://www.ascendientlearning.com/it-training/savings/cyberweek-promo",
+      "group": "Cloud security",
+      "mode": "watch"
+    },
+    {
+      "name": "Training Camp current promotion",
+      "url": "https://trainingcamp.com/special-offers/",
+      "group": "Security certifications",
+      "mode": "watch"
+    },
+    {
+      "name": "Risk Tide current promotion",
+      "url": "https://www.risktide.com/aaism-boot-camp",
+      "group": "AI governance",
+      "mode": "watch"
+    },
+    {
+      "name": "GitHub current promotion",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "group": "AI governance",
+      "mode": "watch"
     }
   ],
   "curation": {

@@ -169,6 +169,10 @@ def run():
           "url":u,"title":old.get("title"),"source":old.get("provider"),
           "group":old.get("category"),"publishedAt":None,"score":old.get("score",85),
         })
+    # Keep a verified curator listing authoritative until its deadline passes.
+    # Monitoring can still discover a subsequent campaign once the listing expires.
+    manual_live_urls={x.get("source") for x in manual if x.get("publicationStatus","active")=="active" and (not x.get("deadline") or x["deadline"]>=TODAY.isoformat())}
+    targets={url:lead for url,lead in targets.items() if url not in manual_live_urls}
     active=[];decisions=[];inactive=[];status_counts={}
     for url,lead in sorted(targets.items()):
         if not urlparse(url).hostname or not any(urlparse(url).hostname==x or urlparse(url).hostname.endswith("."+x) for x in hosts):
