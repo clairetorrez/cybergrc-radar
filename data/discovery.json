@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-16T23:02:57Z",
+  "lastChecked": "2026-12-17T20:33:57Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -47,7 +47,7 @@
     {
       "name": "AWS Certification Benefits",
       "ok": true,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "name": "AWS Training",
@@ -602,7 +602,7 @@
         "ISO 42001"
       ],
       "group": "GRC and ISO",
-      "status": "needs_recheck",
+      "status": "needs_review",
       "score": 60,
       "why": [
         "GRC focus: ISO 42001",
@@ -613,8 +613,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-16",
-      "lastChecked": "2026-12-16T23:02:50Z",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17T20:33:51Z",
       "fingerprint": "42dfef40643868efeb",
       "verified": false,
       "reviewRequired": true
@@ -629,7 +629,7 @@
         "ISO 22301"
       ],
       "group": "GRC and ISO",
-      "status": "needs_recheck",
+      "status": "needs_review",
       "score": 60,
       "why": [
         "GRC focus: ISO 22301",
@@ -640,8 +640,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-16",
-      "lastChecked": "2026-12-16T23:02:50Z",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17T20:33:51Z",
       "fingerprint": "e61abdfd0374634ec7",
       "verified": false,
       "reviewRequired": true
@@ -656,7 +656,7 @@
         "ISO 27001"
       ],
       "group": "GRC and ISO",
-      "status": "needs_recheck",
+      "status": "needs_review",
       "score": 60,
       "why": [
         "GRC focus: ISO 27001",
@@ -667,8 +667,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-16",
-      "lastChecked": "2026-12-16T23:02:50Z",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17T20:33:51Z",
       "fingerprint": "10d581ea845f73c98e",
       "verified": false,
       "reviewRequired": true
@@ -695,8 +695,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-16",
-      "lastChecked": "2026-12-16T23:02:51Z",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17T20:33:52Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1086,7 +1086,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-16T23:02:33Z",
+      "lastChecked": "2026-12-17T20:33:39Z",
       "linkStatus": 403
     },
     {
@@ -1173,7 +1173,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-16T23:02:33Z",
+      "lastChecked": "2026-12-17T20:33:40Z",
       "linkStatus": 403
     },
     {
@@ -1451,8 +1451,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-16",
-      "lastChecked": "2026-12-16T23:02:49Z",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17T20:33:50Z",
       "fingerprint": "fee9008380c270efaa",
       "verified": false,
       "reviewRequired": true
@@ -1950,8 +1950,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-16",
-      "lastChecked": "2026-12-16T23:02:50Z",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17T20:33:52Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -2224,11 +2224,11 @@
       ],
       "evidence": "If the pilot exam is successful, the AI security certification will transition to an operational certification program within ISC2’s portfolio.",
       "priceHint": "Not confirmed",
-      "deadlineHint": null,
+      "deadlineHint": "2027-01-24",
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-16",
-      "lastChecked": "2026-12-16T23:02:48Z",
+      "lastSeen": "2026-12-17",
+      "lastChecked": "2026-12-17T20:33:50Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true

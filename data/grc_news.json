@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "title": "SOC 2 + AIUC-1: Comprehensive Assurance for Agentic Software",
+      "source": "Cloud Security Alliance",
+      "date": "2026-12-10",
+      "category": "AI governance",
+      "url": "https://cloudsecurityalliance.org/articles/soc-2-aiuc-1-comprehensive-assurance-for-agentic-software"
+    },
     {
       "title": "Securing AI: Analysis of the Complete Security Stack with Governance and Controls",
       "source": "Cloud Security Alliance",
@@ -28,13 +35,6 @@
       "date": "2026-12-03",
       "category": "Engineering",
       "url": "https://www.corporatecomplianceinsights.com/drata-third-party-risk-management-2026/"
-    },
-    {
-      "title": "FedRAMP 20x in 2027: What Cloud Service Providers Need to Know",
-      "source": "Cloud Security Alliance",
-      "date": "2026-11-17",
-      "category": "Engineering",
-      "url": "https://cloudsecurityalliance.org/articles/fedramp-20x-in-2027-what-cloud-service-providers-need-to-know"
     }
   ]
 }
