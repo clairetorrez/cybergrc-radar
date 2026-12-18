@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-17T20:33:57Z",
+  "lastChecked": "2026-12-18T20:31:06Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -66,6 +66,11 @@
       "error": "Redirect outside configured source hosts"
     },
     {
+      "name": "Anthropic Framework & Foundations",
+      "ok": true,
+      "candidates": 1
+    },
+    {
       "name": "Apprenti Cybersecurity Apprenticeship",
       "ok": true,
       "candidates": 5
@@ -74,6 +79,11 @@
       "name": "Apprenticeship USA",
       "ok": true,
       "candidates": 12
+    },
+    {
+      "name": "Ascendient Learning current promotion",
+      "ok": true,
+      "candidates": 2
     },
     {
       "name": "Bugcrowd Researchers",
@@ -138,8 +148,9 @@
     },
     {
       "name": "Cyber AB",
-      "ok": true,
-      "candidates": 1
+      "ok": false,
+      "candidates": 0,
+      "error": "The read operation timed out"
     },
     {
       "name": "CyberUp Apprenticeship",
@@ -213,6 +224,11 @@
     },
     {
       "name": "GitHub Good First Issues",
+      "ok": true,
+      "candidates": 2
+    },
+    {
+      "name": "GitHub current promotion",
       "ok": true,
       "candidates": 2
     },
@@ -313,6 +329,11 @@
       "candidates": 1
     },
     {
+      "name": "Linux Foundation current promotion",
+      "ok": true,
+      "candidates": 2
+    },
+    {
       "name": "Linux Foundation promotion",
       "ok": true,
       "candidates": 4
@@ -364,6 +385,11 @@
       "name": "Microsoft University Internships",
       "ok": true,
       "candidates": 0
+    },
+    {
+      "name": "Microsoft free scenario-based cybersecurity training",
+      "ok": true,
+      "candidates": 2
     },
     {
       "name": "Modern Security promotion",
@@ -507,7 +533,17 @@
       "candidates": 1
     },
     {
+      "name": "Risk Tide current promotion",
+      "ok": true,
+      "candidates": 4
+    },
+    {
       "name": "SANS Cyber Solutions Fest",
+      "ok": true,
+      "candidates": 10
+    },
+    {
+      "name": "SANS Institute free cybersecurity exercises",
       "ok": true,
       "candidates": 10
     },
@@ -520,6 +556,12 @@
       "name": "Science of Apps TPRM Certificate",
       "ok": true,
       "candidates": 1
+    },
+    {
+      "name": "Semgrep free secure coding and AppSec training",
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "Shared Assessments CTPRP Bootcamp November",
@@ -548,6 +590,11 @@
     },
     {
       "name": "Third Party Risk Association Certificate Programs",
+      "ok": true,
+      "candidates": 1
+    },
+    {
+      "name": "Training Camp current promotion",
       "ok": true,
       "candidates": 1
     },
@@ -590,8 +637,89 @@
       "candidates": 0
     }
   ],
-  "newLeads": 0,
+  "newLeads": 3,
   "leads": [
+    {
+      "id": "02f8a2c0a3452ab0df",
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "source": "GitHub current promotion",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "category": "Discounts & vouchers",
+      "topics": [],
+      "group": "AI governance",
+      "status": "needs_review",
+      "score": 100,
+      "why": [
+        "Discount signal",
+        "Recent announcement",
+        "Closing soon",
+        "Targeted source watch"
+      ],
+      "evidence": "A new 30% off discount for aut… Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "priceHint": "30% off",
+      "deadlineHint": "2026-12-31",
+      "publishedAt": "2026-12-15",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:58Z",
+      "fingerprint": "9a609ec4599fbb80da",
+      "verified": false,
+      "reviewRequired": true
+    },
+    {
+      "id": "075107e66bc4f21228",
+      "title": "ISACA AAISM ™ Certification Training & Boot Camp",
+      "source": "Risk Tide current promotion",
+      "url": "https://www.risktide.com/aaism-boot-camp",
+      "category": "Training",
+      "topics": [
+        "AI governance"
+      ],
+      "group": "AI governance",
+      "status": "needs_review",
+      "score": 65,
+      "why": [
+        "GRC focus: AI governance",
+        "Targeted source watch"
+      ],
+      "evidence": "Taught by a certified ISACA instructor, with an exam voucher, a free retake, and a clear path to pass built",
+      "priceHint": "Free exam/voucher claimed; confirm terms",
+      "deadlineHint": null,
+      "publishedAt": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:58Z",
+      "fingerprint": "065739ea9e6fd43469",
+      "verified": false,
+      "reviewRequired": true
+    },
+    {
+      "id": "739ba9a538277152b2",
+      "title": "ISACA Certification Training for Your Team",
+      "source": "Risk Tide current promotion",
+      "url": "https://www.risktide.com/isaca-corporate-training",
+      "category": "Training",
+      "topics": [
+        "IT audit"
+      ],
+      "group": "AI governance",
+      "status": "needs_review",
+      "score": 65,
+      "why": [
+        "GRC focus: IT audit",
+        "Targeted source watch"
+      ],
+      "evidence": "Public cohort dates live on each certification page; private team cohorts are scoped in your proposal.",
+      "priceHint": "Not confirmed",
+      "deadlineHint": null,
+      "publishedAt": null,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:58Z",
+      "fingerprint": "13877866588bc39dcf",
+      "verified": false,
+      "reviewRequired": true
+    },
     {
       "id": "97e0bf7090ecea8cbe",
       "title": "PECB ISO/IEC 42001 Lead Implementer Certification Course (Live Online)",
@@ -613,8 +741,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17T20:33:51Z",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:58Z",
       "fingerprint": "42dfef40643868efeb",
       "verified": false,
       "reviewRequired": true
@@ -640,8 +768,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17T20:33:51Z",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:58Z",
       "fingerprint": "e61abdfd0374634ec7",
       "verified": false,
       "reviewRequired": true
@@ -667,8 +795,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17T20:33:51Z",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:58Z",
       "fingerprint": "10d581ea845f73c98e",
       "verified": false,
       "reviewRequired": true
@@ -695,8 +823,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17T20:33:52Z",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:59Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1086,7 +1214,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-17T20:33:39Z",
+      "lastChecked": "2026-12-18T20:30:40Z",
       "linkStatus": 403
     },
     {
@@ -1173,7 +1301,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-17T20:33:40Z",
+      "lastChecked": "2026-12-18T20:30:40Z",
       "linkStatus": 403
     },
     {
@@ -1451,8 +1579,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17T20:33:50Z",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:57Z",
       "fingerprint": "fee9008380c270efaa",
       "verified": false,
       "reviewRequired": true
@@ -1950,34 +2078,9 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17T20:33:52Z",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:59Z",
       "fingerprint": "f802da8553d3b53c2e",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
-      "id": "72e70e8d4574069d26",
-      "title": "PECB Launches free Skills Beta Exams for experts and non-experts' individuals - PECB",
-      "source": "PECB Free Beta Announcement",
-      "url": "https://pecb.com/en/newsReleases/pecb-launches-free-skills-beta-exams-for-experts-and-non-experts-individuals",
-      "category": "Beta & pilot exams",
-      "topics": [],
-      "group": "GRC and ISO",
-      "status": "expired",
-      "score": 78,
-      "why": [
-        "Possible free exam",
-        "Recent announcement"
-      ],
-      "evidence": "To continue delivering reliable and valid exams in compliance with our ASTM E-2659 accreditation, PECB is launching a campaign inviting",
-      "priceHint": "Not confirmed",
-      "deadlineHint": null,
-      "publishedAt": "2026-10-20",
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
-      "lastChecked": "2026-11-02T22:49:57Z",
-      "fingerprint": "2132605069a6a9dffc",
       "verified": false,
       "reviewRequired": true
     },
@@ -2057,84 +2160,6 @@
       "reviewRequired": true
     },
     {
-      "id": "b32b10fde352540bdc",
-      "title": "No One Knows Exam Prep Quite Like ISACA",
-      "source": "ISACA Volunteer",
-      "url": "https://www.isaca.org/credentialing/credentialing-exam-prep",
-      "category": "Other opportunities",
-      "topics": [
-        "IT audit"
-      ],
-      "group": "Volunteer",
-      "status": "not_seen_today",
-      "score": 60,
-      "why": [
-        "GRC focus: IT audit",
-        "Targeted source watch"
-      ],
-      "evidence": "Join today Earn free CPE Browse chapters Volunteer Join today Earn free CPE Browse chapters Volunteer Personalize your Experience Update",
-      "priceHint": "Not confirmed",
-      "deadlineHint": null,
-      "publishedAt": null,
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
-      "lastChecked": "2026-11-02T22:53:25Z",
-      "fingerprint": "3a71560e2a2ae4ccc3",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
-      "id": "1767b637454e8446be",
-      "title": "Train the New Generation of CMMC Assessors",
-      "source": "ISACA Volunteer",
-      "url": "https://www.isaca.org/credentialing/cci",
-      "category": "Other opportunities",
-      "topics": [
-        "CMMC"
-      ],
-      "group": "Volunteer",
-      "status": "not_seen_today",
-      "score": 60,
-      "why": [
-        "GRC focus: CMMC",
-        "Targeted source watch"
-      ],
-      "evidence": "Join today Earn free CPE Browse chapters Volunteer Join today Earn free CPE Browse chapters Volunteer Personalize your Experience Update",
-      "priceHint": "Not confirmed",
-      "deadlineHint": null,
-      "publishedAt": null,
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
-      "lastChecked": "2026-11-02T22:53:26Z",
-      "fingerprint": "c11203b742c49744e1",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
-      "id": "134a51dbd17a28c63e",
-      "title": "The AAIG Beta Application Period Is Now Closed",
-      "source": "ISACA Foundation",
-      "url": "https://www.isaca.org/credentialing/aaig",
-      "category": "Beta & pilot exams",
-      "topics": [],
-      "group": "Scholarships",
-      "status": "not_seen_today",
-      "score": 57,
-      "why": [
-        "Beta program"
-      ],
-      "evidence": "Join today Earn free CPE Browse chapters Volunteer Join today Earn free CPE Browse chapters Volunteer Personalize your Experience Update",
-      "priceHint": "Not confirmed",
-      "deadlineHint": null,
-      "publishedAt": null,
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
-      "lastChecked": "2026-11-02T22:49:59Z",
-      "fingerprint": "8bd61ab532d3ffa553",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
       "id": "97b20dda128860d52e",
       "title": "Upskill Your Team to Power Business Growth",
       "source": "ISACA Volunteer",
@@ -2159,54 +2184,6 @@
       "reviewRequired": true
     },
     {
-      "id": "a6504ac7468666793e",
-      "title": "Become a Part of Our Digital Trust Community",
-      "source": "ISACA Volunteer",
-      "url": "https://www.isaca.org/membership/get-involved",
-      "category": "Other opportunities",
-      "topics": [],
-      "group": "Volunteer",
-      "status": "not_seen_today",
-      "score": 55,
-      "why": [
-        "Targeted source watch"
-      ],
-      "evidence": "From a year-long commitment to just an hour of your time, ISACA volunteer opportunities fit every professional’s needs.",
-      "priceHint": "Not confirmed",
-      "deadlineHint": null,
-      "publishedAt": null,
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
-      "lastChecked": "2026-11-02T22:53:25Z",
-      "fingerprint": "27b970de30a5baa622",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
-      "id": "661bd3675c2dcce87a",
-      "title": "Your Cybersecurity Journey Begins Here",
-      "source": "ISACA Volunteer",
-      "url": "https://www.isaca.org/credentialing/ccs",
-      "category": "Other opportunities",
-      "topics": [],
-      "group": "Volunteer",
-      "status": "not_seen_today",
-      "score": 55,
-      "why": [
-        "Targeted source watch"
-      ],
-      "evidence": "Join today Earn free CPE Browse chapters Volunteer Join today Earn free CPE Browse chapters Volunteer Personalize your Experience Update",
-      "priceHint": "Not confirmed",
-      "deadlineHint": null,
-      "publishedAt": null,
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
-      "lastChecked": "2026-11-02T22:53:25Z",
-      "fingerprint": "b8b002bc4f231167fa",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
       "id": "6c0e76600b69af4831",
       "title": "AI Security Certification",
       "source": "ISC2 AI Security Pilot",
@@ -2227,33 +2204,9 @@
       "deadlineHint": "2027-01-24",
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-17",
-      "lastChecked": "2026-12-17T20:33:50Z",
+      "lastSeen": "2026-12-18",
+      "lastChecked": "2026-12-18T20:30:56Z",
       "fingerprint": "4facbad5e3f2dba998",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
-      "id": "05ee1b9aa1a9f76c10",
-      "title": "ISACA Foundation Scholarships",
-      "source": "ISACA Foundation",
-      "url": "https://www.isaca.org/resources/brochure/isaca-foundation-scholarships",
-      "category": "Scholarships",
-      "topics": [],
-      "group": "Scholarships",
-      "status": "not_seen_today",
-      "score": 49,
-      "why": [
-        "Experience or funding"
-      ],
-      "evidence": "Learn more about ISACA Foundation's 2026 scholarship cycles and opportunities.",
-      "priceHint": "Not confirmed",
-      "deadlineHint": null,
-      "publishedAt": null,
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
-      "lastChecked": "2026-11-02T22:49:58Z",
-      "fingerprint": "9ad81313b89518195e",
       "verified": false,
       "reviewRequired": true
     }

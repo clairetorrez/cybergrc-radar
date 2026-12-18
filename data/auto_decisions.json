@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-17T20:33:58Z",
+  "lastChecked": "2026-12-18T20:31:08Z",
   "decisions": [
     {
       "url": "https://cloudbreach.io/studentdiscount",
@@ -25,6 +25,11 @@
       "url": "https://reconn.io/products/pecb-iso-42001-lead-implementer-live-online",
       "status": "withheld",
       "reason": "insufficient_offer_evidence"
+    },
+    {
+      "url": "https://www.risktide.com/isaca-corporate-training",
+      "status": "withheld",
+      "reason": "deadline_not_confirmed"
     }
   ]
 }
