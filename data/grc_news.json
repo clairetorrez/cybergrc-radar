@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "title": "SOC 2 + AIUC-1: Comprehensive Assurance for Agentic Software",
@@ -9,18 +9,18 @@
       "url": "https://cloudsecurityalliance.org/articles/soc-2-aiuc-1-comprehensive-assurance-for-agentic-software"
     },
     {
-      "title": "Securing AI: Analysis of the Complete Security Stack with Governance and Controls",
-      "source": "Cloud Security Alliance",
-      "date": "2026-12-01",
-      "category": "Federal",
-      "url": "https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls"
-    },
-    {
       "title": "SOC 2 Is Getting an Update: What the Revised Trust Services Criteria Mean for Your Organization",
       "source": "Cloud Security Alliance",
       "date": "2026-12-10",
       "category": "Industry",
       "url": "https://cloudsecurityalliance.org/articles/soc-2-is-getting-an-update-what-the-revised-trust-services-criteria-mean-for-your-organization"
+    },
+    {
+      "title": "Securing AI: Analysis of the Complete Security Stack with Governance and Controls",
+      "source": "Cloud Security Alliance",
+      "date": "2026-12-01",
+      "category": "Federal",
+      "url": "https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls"
     },
     {
       "title": "DOJ’s AI Guidance Is a Warning Shot",

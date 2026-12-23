@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-22T21:27:38Z",
+  "lastChecked": "2026-12-23T21:19:29Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -123,9 +123,8 @@
     },
     {
       "name": "CertFirst promotion",
-      "ok": false,
-      "candidates": 0,
-      "error": "HTTP Error 500: Internal Server Error"
+      "ok": true,
+      "candidates": 4
     },
     {
       "name": "Cloud Security Alliance",
@@ -661,8 +660,8 @@
       "deadlineHint": "2026-12-31",
       "publishedAt": "2026-12-15",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:34Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:08Z",
       "fingerprint": "9a609ec4599fbb80da",
       "verified": false,
       "reviewRequired": true
@@ -688,8 +687,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:34Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:08Z",
       "fingerprint": "065739ea9e6fd43469",
       "verified": false,
       "reviewRequired": true
@@ -715,8 +714,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:34Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:09Z",
       "fingerprint": "13877866588bc39dcf",
       "verified": false,
       "reviewRequired": true
@@ -742,8 +741,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:34Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:08Z",
       "fingerprint": "d9ab80760b2fd93866",
       "verified": false,
       "reviewRequired": true
@@ -769,8 +768,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:34Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:08Z",
       "fingerprint": "16d87732a36f0937e3",
       "verified": false,
       "reviewRequired": true
@@ -796,8 +795,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:34Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:08Z",
       "fingerprint": "2e71229f06ef892171",
       "verified": false,
       "reviewRequired": true
@@ -824,8 +823,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:35Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:10Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1215,7 +1214,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-22T21:27:20Z",
+      "lastChecked": "2026-12-23T21:18:47Z",
       "linkStatus": 403
     },
     {
@@ -1302,7 +1301,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-22T21:27:20Z",
+      "lastChecked": "2026-12-23T21:18:48Z",
       "linkStatus": 403
     },
     {
@@ -1328,58 +1327,6 @@
       "lastSeen": "2026-11-10",
       "lastChecked": "2026-11-10T00:15:21Z",
       "fingerprint": "09e20300fc17c6c464",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
-      "id": "f69c0a88e8ab769fa7",
-      "title": "TPRA Risk Domain Deep Dives panel, November 12",
-      "source": "Third Party Risk Association",
-      "url": "https://www.tprassociation.org/open-meetings",
-      "category": "TPRM webinar and CPE",
-      "topics": [],
-      "group": "Research intake",
-      "status": "expired",
-      "score": 75,
-      "why": [
-        "Research intake",
-        "Official provider link",
-        "Awaiting terms verification"
-      ],
-      "evidence": "November 12 2026, 10–11 AM Central, 1 CPE. Nonmembers can register. Price not confirmed, do not label free.",
-      "priceHint": "Not confirmed",
-      "deadlineHint": "2026-11-12",
-      "publishedAt": null,
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-07",
-      "lastChecked": null,
-      "fingerprint": "f69c0a88e8ab769fa7",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
-      "id": "a12f0716dfcdf6b5bf",
-      "title": "Shared Assessments CTPRP virtual bootcamp November 17–18",
-      "source": "Shared Assessments",
-      "url": "https://education.sharedassessments.org/Shared_Assessments/Shared_Assessments/Events/Live_Events/CTPRP_Certification_Bootcamp_November_2026.aspx",
-      "category": "Paid TPRM exam preparation",
-      "topics": [],
-      "group": "Research intake",
-      "status": "expired",
-      "score": 75,
-      "why": [
-        "Research intake",
-        "Official provider link",
-        "Awaiting terms verification"
-      ],
-      "evidence": "Listed member $795, nonmember $995. Training only; exam separate. Reverify official terms.",
-      "priceHint": "Not confirmed",
-      "deadlineHint": "2026-11-18",
-      "publishedAt": null,
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-07",
-      "lastChecked": null,
-      "fingerprint": "a12f0716dfcdf6b5bf",
       "verified": false,
       "reviewRequired": true
     },
@@ -1580,8 +1527,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:33Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:07Z",
       "fingerprint": "fee9008380c270efaa",
       "verified": false,
       "reviewRequired": true
@@ -1788,8 +1735,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:35Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:09Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -1839,8 +1786,8 @@
       "deadlineHint": "2027-01-24",
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-22",
-      "lastChecked": "2026-12-22T21:27:32Z",
+      "lastSeen": "2026-12-23",
+      "lastChecked": "2026-12-23T21:19:06Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
