@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-25T21:18:53Z",
+  "lastChecked": "2026-12-26T20:08:09Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -660,8 +660,8 @@
       "deadlineHint": "2026-12-31",
       "publishedAt": "2026-12-15",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-25",
-      "lastChecked": "2026-12-25T21:18:47Z",
+      "lastSeen": "2026-12-26",
+      "lastChecked": "2026-12-26T20:07:42Z",
       "fingerprint": "9a609ec4599fbb80da",
       "verified": false,
       "reviewRequired": true
@@ -676,20 +676,20 @@
         "AI governance"
       ],
       "group": "AI governance",
-      "status": "needs_review",
+      "status": "needs_recheck",
       "score": 65,
       "why": [
         "GRC focus: AI governance",
         "Targeted source watch"
       ],
-      "evidence": "Taught by a certified ISACA instructor, with an exam voucher, a free retake, and a clear path to pass built",
-      "priceHint": "Free exam/voucher claimed; confirm terms",
+      "evidence": "Exam voucher, official ISACA materials and a free retake included.",
+      "priceHint": "Not confirmed",
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-25",
-      "lastChecked": "2026-12-25T21:18:48Z",
-      "fingerprint": "065739ea9e6fd43469",
+      "lastSeen": "2026-12-26",
+      "lastChecked": "2026-12-26T20:07:42Z",
+      "fingerprint": "0f674c069027e2f86a",
       "verified": false,
       "reviewRequired": true
     },
@@ -714,8 +714,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-25",
-      "lastChecked": "2026-12-25T21:18:48Z",
+      "lastSeen": "2026-12-26",
+      "lastChecked": "2026-12-26T20:07:42Z",
       "fingerprint": "13877866588bc39dcf",
       "verified": false,
       "reviewRequired": true
@@ -823,8 +823,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-25",
-      "lastChecked": "2026-12-25T21:18:49Z",
+      "lastSeen": "2026-12-26",
+      "lastChecked": "2026-12-26T20:07:43Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1214,7 +1214,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-25T21:18:34Z",
+      "lastChecked": "2026-12-26T20:07:19Z",
       "linkStatus": 403
     },
     {
@@ -1301,34 +1301,8 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-25T21:18:34Z",
+      "lastChecked": "2026-12-26T20:07:19Z",
       "linkStatus": 403
-    },
-    {
-      "id": "88c499d4f4dc0ca7f1",
-      "title": "PECB Launches free Beta Exams for ISO 9001:2026 Foundation for experts and non-experts’ individuals - PECB",
-      "source": "PECB Free Beta Announcement",
-      "url": "https://pecb.com/en/newsReleases/pecb-launches-free-beta-exams-for-iso-90012026-foundation-for-experts-and-non-experts-individuals",
-      "category": "Beta & pilot exams",
-      "topics": [],
-      "group": "GRC and ISO",
-      "status": "not_seen_today",
-      "score": 99,
-      "why": [
-        "Possible free exam",
-        "Recent announcement",
-        "Targeted source watch"
-      ],
-      "evidence": "If you are interested in participating, please send an email to beta.exams@pecb.com with the subject line “ ISO 9001:2026 Foundation",
-      "priceHint": "Not confirmed",
-      "deadlineHint": null,
-      "publishedAt": "2026-11-09",
-      "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
-      "lastChecked": "2026-11-10T00:15:21Z",
-      "fingerprint": "09e20300fc17c6c464",
-      "verified": false,
-      "reviewRequired": true
     },
     {
       "id": "24e31f134f0ebed27e",
@@ -1527,8 +1501,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-25",
-      "lastChecked": "2026-12-25T21:18:46Z",
+      "lastSeen": "2026-12-26",
+      "lastChecked": "2026-12-26T20:07:40Z",
       "fingerprint": "fee9008380c270efaa",
       "verified": false,
       "reviewRequired": true
@@ -1735,8 +1709,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-25",
-      "lastChecked": "2026-12-25T21:18:49Z",
+      "lastSeen": "2026-12-26",
+      "lastChecked": "2026-12-26T20:07:43Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -1786,8 +1760,8 @@
       "deadlineHint": "2027-01-24",
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-25",
-      "lastChecked": "2026-12-25T21:18:46Z",
+      "lastSeen": "2026-12-26",
+      "lastChecked": "2026-12-26T20:07:40Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
