@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-26T20:08:09Z",
+  "lastChecked": "2026-12-27T20:39:56Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -84,7 +84,7 @@
       "name": "Ascendient Learning current promotion",
       "ok": false,
       "candidates": 0,
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "name": "Bugcrowd Researchers",
@@ -660,8 +660,8 @@
       "deadlineHint": "2026-12-31",
       "publishedAt": "2026-12-15",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-26",
-      "lastChecked": "2026-12-26T20:07:42Z",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27T20:39:51Z",
       "fingerprint": "9a609ec4599fbb80da",
       "verified": false,
       "reviewRequired": true
@@ -676,7 +676,7 @@
         "AI governance"
       ],
       "group": "AI governance",
-      "status": "needs_recheck",
+      "status": "needs_review",
       "score": 65,
       "why": [
         "GRC focus: AI governance",
@@ -687,8 +687,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-26",
-      "lastChecked": "2026-12-26T20:07:42Z",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27T20:39:51Z",
       "fingerprint": "0f674c069027e2f86a",
       "verified": false,
       "reviewRequired": true
@@ -714,8 +714,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-26",
-      "lastChecked": "2026-12-26T20:07:42Z",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27T20:39:51Z",
       "fingerprint": "13877866588bc39dcf",
       "verified": false,
       "reviewRequired": true
@@ -823,8 +823,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-26",
-      "lastChecked": "2026-12-26T20:07:43Z",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27T20:39:52Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1214,7 +1214,7 @@
       "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
       "priceHint": "$22–$25/hour reported",
       "score": 75,
-      "lastChecked": "2026-12-26T20:07:19Z",
+      "lastChecked": "2026-12-27T20:39:37Z",
       "linkStatus": 403
     },
     {
@@ -1301,7 +1301,7 @@
       "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
       "priceHint": "Paid apprenticeship; amount varies",
       "score": 69,
-      "lastChecked": "2026-12-26T20:07:19Z",
+      "lastChecked": "2026-12-27T20:39:37Z",
       "linkStatus": 403
     },
     {
@@ -1459,31 +1459,6 @@
       "reviewRequired": true
     },
     {
-      "id": "1d02a1c1dfa67d52d3",
-      "title": "Factor Investing & Smart Beta Certification",
-      "source": "Science of Apps TPRM Certificate",
-      "url": "https://scienceofapps.com/certification/factor-investing-and-smart-beta-certification",
-      "category": "Beta & pilot exams",
-      "topics": [],
-      "group": "Third-party risk",
-      "status": "not_seen_today",
-      "score": 72,
-      "why": [
-        "Beta program",
-        "Targeted source watch"
-      ],
-      "evidence": "Free Factor Investing & Smart Beta certification for 2026–2027.",
-      "priceHint": "Free exam/voucher claimed; confirm terms",
-      "deadlineHint": null,
-      "publishedAt": null,
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-11",
-      "lastChecked": "2026-11-11T22:41:38Z",
-      "fingerprint": "b32e8e78c3fc1f8344",
-      "verified": false,
-      "reviewRequired": true
-    },
-    {
       "id": "cb0d24cf9702c3dccf",
       "title": "50% Off All Training & Exams Today Only",
       "source": "CSA Cyber Monday 2026 Promotion",
@@ -1501,8 +1476,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-26",
-      "lastChecked": "2026-12-26T20:07:40Z",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27T20:39:50Z",
       "fingerprint": "fee9008380c270efaa",
       "verified": false,
       "reviewRequired": true
@@ -1709,8 +1684,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-26",
-      "lastChecked": "2026-12-26T20:07:43Z",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27T20:39:51Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -1760,8 +1735,8 @@
       "deadlineHint": "2027-01-24",
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-26",
-      "lastChecked": "2026-12-26T20:07:40Z",
+      "lastSeen": "2026-12-27",
+      "lastChecked": "2026-12-27T20:39:49Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
