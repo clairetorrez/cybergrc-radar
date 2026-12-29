@@ -40,6 +40,13 @@ class AutoPublishingTests(unittest.TestCase):
         self.assertIsNone(offer)
         self.assertEqual(reason,"offer_closed")
 
+    def test_fellowship_is_not_mislabeled_as_scholarship(self):
+        cutoff=(TODAY+dt.timedelta(days=5)).strftime("%B %d, %Y")
+        raw=page("AI Governance Fellowship", "Applications open. Apply by "+cutoff+". Fellows receive a stipend. Applicants with relevant policy and cybersecurity experience may submit an application for the program.")
+        offer,reason=parse_offer(SOURCE,raw)
+        self.assertIsNone(offer)
+        self.assertEqual(reason,"fellowship_terms_require_review")
+
     def test_old_deadline_is_not_published(self):
         cutoff=(TODAY-dt.timedelta(days=1)).strftime("%B %d, %Y")
         raw=page("AI Security Certification",

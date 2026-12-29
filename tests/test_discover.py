@@ -35,6 +35,10 @@ class DiscoveryTests(unittest.TestCase):
         page="""<html><body><h1>Free Courses</h1><p>Free training courses for everyone.</p></body></html>"""
         self.assertIsNone(discover.process_page(src,"https://training.linuxfoundation.org/free","",page))
 
+    def test_fellowship_category(self):
+        self.assertEqual(discover.category("AI Governance Fellowship",""),"Fellowships")
+        self.assertEqual(discover.category("Cybersecurity Scholarship",""),"Scholarships")
+
     def test_host_approved(self):
         allowed={"isaca.org","isc2.org"}
         self.assertTrue(discover.allowed("https://www.isaca.org/credentialing",allowed))

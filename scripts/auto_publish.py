@@ -51,6 +51,10 @@ def parse_offer(lead,raw):
     title=clean(" ".join(parsed.heading) or parsed.meta.get("og:title") or lead.get("title"),170)
     desc=clean(parsed.meta.get("description") or parsed.meta.get("og:description"),380)
     body=page_text(parsed)
+    # Fellowships have distinct funding and application terms. Keep new cohorts
+    # in discovery until an official provider terms review, not as scholarships.
+    if lead.get("group")=="AI fellowships" or re.search(r"\bfellowship\b",title,re.I):
+        return None,"fellowship_terms_require_review"
     # A specific announcement is required, not a generic provider landing page.
     if not title or GENERAL.fullmatch(title):return None,"generic_page"
     if BAD_TITLE.search(title) and not re.search(r"\b(beta|pilot|free|discount|scholarship)\b",title,re.I):

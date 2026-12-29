@@ -151,7 +151,8 @@ def deadline_from_text(text):
 
 def category(title,body):
     t=(title+" "+body[:1200]).lower()
-    if re.search(r"\bscholarship|fellowship|grant\b",title,re.I):return "Scholarships"
+    if re.search(r"\bfellowship\b",title,re.I):return "Fellowships"
+    if re.search(r"\bscholarship|grant\b",title,re.I):return "Scholarships"
     if re.search(r"\bapprenticeship|apprentice|internship|intern|rotational program|cohort\b",title,re.I):return "Apprenticeships & internships" 
     if re.search(r"\bvolunteer|working group|contribut|externship\b",title,re.I):return "Volunteer & experience"
     if re.search(r"\bbeta\b|\bpilot\b",(title+" "+body[:600]) if "Certification Pilot" in body[:600] or "pilot exam" in body[:600] else title,re.I):return "Beta & pilot exams"

@@ -748,6 +748,132 @@
       "url": "https://www.sans.org/cyber-ranges/holiday-hack-challenge",
       "group": "Security certifications",
       "mode": "watch"
+    },
+    {
+      "name": "Compute Fellows fellowship applications",
+      "url": "https://computefellows.org/accelerator",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Safe AI Germany fellowship applications",
+      "url": "https://safeaigermany.org/programmes/residential-fellowship/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "PRISM fellowship applications",
+      "url": "https://prism-research.org/blog/2027-mentors-short-window",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Kairos / SPAR fellowship applications",
+      "url": "https://sparai.org/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "EuroMedAI fellowship applications",
+      "url": "https://euromedai.org/en/medmas/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "AI Security Bootcamp training applications",
+      "url": "https://aisb.dev/2027/mar/san-francisco/",
+      "group": "AI governance",
+      "mode": "watch"
+    },
+    {
+      "name": "Arcadia Impact fellowship applications",
+      "url": "https://www.arcadiaimpact.org/aigt",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Pivotal Research fellowship applications",
+      "url": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Lisbon AI Safety Hub fellowship applications",
+      "url": "https://www.lisbonaisafetyhub.org/fellowship",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Institute for Law & AI fellowship applications",
+      "url": "https://law-ai.org/summer-fellowship-us/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Institute for Law & AI fellowship applications",
+      "url": "https://law-ai.org/srf-lf/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Institute for Law & AI fellowship applications",
+      "url": "https://law-ai.org/srf-eu/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "PRISM research fellowship",
+      "url": "https://prism-research.org/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "MATS fellowship",
+      "url": "https://www.matsprogram.org/program/summer-2027",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Generality Labs evaluation auditor training",
+      "url": "https://generality.org/careers/evaluation-auditor/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Heron AI security research fellowship",
+      "url": "https://www.heronsec.ai/researchfellowship",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "IAPS AI policy fellowship",
+      "url": "https://www.iaps.ai/fellowship",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "Talos policy leaders programme",
+      "url": "https://www.talosnetwork.org/policy-leaders-programme",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "M3 AI security fellowship",
+      "url": "https://m3fellowship.com/",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "GovAI DC summer fellowship",
+      "url": "https://www.governance.ai/post/dc-summer-fellowship-2027",
+      "group": "AI fellowships",
+      "mode": "watch"
+    },
+    {
+      "name": "GovAI UK applied fellowship",
+      "url": "https://www.governance.ai/post/uk-summer-fellowship-2027-applied-track",
+      "group": "AI fellowships",
+      "mode": "watch"
     }
   ],
   "curation": {

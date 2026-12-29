@@ -1043,6 +1043,351 @@
       "verificationMethod": "official_provider_terms_review",
       "publicationStatus": "active",
       "featured": false
+    },
+    {
+      "id": "curated-compute-governance-accelerator-2027",
+      "title": "Compute Governance Career Accelerator, 2027",
+      "provider": "Compute Fellows",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "Funding not specified",
+      "description": "Eight-week remote cohort on compute oversight, reporting thresholds, cloud infrastructure, export controls and verification.",
+      "eligibility": "Early-career practitioners interested in compute policy; approximately 5 hours per week. Limited to 12–15 participants.",
+      "source": "https://computefellows.org/accelerator",
+      "deadline": "2026-12-31",
+      "dateLabel": "Apply by Dec 31, 2026",
+      "frameworks": [
+        "AI governance",
+        "Cloud security",
+        "Compute governance",
+        "Verification"
+      ],
+      "tags": [
+        "Remote",
+        "Part-time"
+      ],
+      "score": 95,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-saige-residential-2027",
+      "title": "SAIGE Residential Fellowship, 2027",
+      "provider": "Safe AI Germany",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "€3,000/month stipend; no fees",
+      "description": "Twelve-week mentored research fellowship with a technical track in Tübingen and an AI governance track in Berlin.",
+      "eligibility": "Relevant computer science, math, law or policy background; full-time in Germany March 15–June 6. International applicants welcome, but visa sponsorship unavailable.",
+      "source": "https://safeaigermany.org/programmes/residential-fellowship/",
+      "deadline": "2027-01-03",
+      "dateLabel": "Apply by Jan 3, 2027",
+      "frameworks": [
+        "AI governance",
+        "AI risk",
+        "AI safety"
+      ],
+      "tags": [
+        "Germany",
+        "Full-time",
+        "Paid fellowship"
+      ],
+      "score": 89,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-prism-ai-safety-2027",
+      "title": "PRISM AI Safety Research Fellowship, 2027",
+      "provider": "PRISM",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "Funding not confirmed",
+      "description": "Remote 16-week mentored research program with projects on AI evaluations, multi-agent risks and technical governance. Teams develop a research paper.",
+      "eligibility": "Applicants should match the skills requested by the project mentor. Runs Jan 31–May 23. Priority applications due Dec 30; final deadline Jan 8.",
+      "source": "https://prism-research.org/blog/2027-mentors-short-window",
+      "deadline": "2027-01-08",
+      "dateLabel": "Apply by Jan 8, 2027",
+      "frameworks": [
+        "AI governance",
+        "AI assurance",
+        "AI evaluations"
+      ],
+      "tags": [
+        "Remote",
+        "Part-time"
+      ],
+      "score": 92,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-spar-spring-2027",
+      "title": "SPAR Spring 2027 Fellowship",
+      "provider": "Kairos / SPAR",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "Approved project expenses covered; stipends vary",
+      "description": "Remote mentored projects in AI risk, policy, governance and technical security. Candidates can apply to multiple projects.",
+      "eligibility": "Students and professionals with relevant technical, policy or other experience; 5–40 hours/week depending on project. Generally unpaid, some projects offer stipends.",
+      "source": "https://sparai.org/",
+      "deadline": "2027-01-13",
+      "dateLabel": "Apply by Jan 13, 2027",
+      "frameworks": [
+        "AI governance",
+        "AI security",
+        "AI risk"
+      ],
+      "tags": [
+        "Remote",
+        "Flexible"
+      ],
+      "score": 97,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-medmas-2027",
+      "title": "MedMAS AI Safety & Multi-Agent Security Fellowship, 2027",
+      "provider": "EuroMedAI",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "Funding not confirmed",
+      "description": "Remote collaborative research on AI-agent security and accountability, including governance and multi-agent risk.",
+      "eligibility": "Based in or a national of a Mediterranean country; early-career researchers with relevant technical or policy skills, 5–6 hours/week for 16 weeks.",
+      "source": "https://euromedai.org/en/medmas/",
+      "deadline": "2027-01-15",
+      "dateLabel": "Apply by Jan 15, 2027",
+      "frameworks": [
+        "AI security",
+        "AI governance",
+        "Agentic AI"
+      ],
+      "tags": [
+        "Remote",
+        "Part-time",
+        "Regional eligibility"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-aisb-sf-march-2027",
+      "title": "AI Security Bootcamp, San Francisco March 2027",
+      "provider": "AI Security Bootcamp",
+      "category": "AI governance",
+      "kind": "Free training",
+      "price": "$0 for accepted participants; lodging and meals covered",
+      "description": "Hands-on intensive for experienced security practitioners, covering AI threat modeling, application and infrastructure security, and frontier AI controls.",
+      "eligibility": "Security professionals; selective application and technical assessment. In-person March 21–27; travel support depends on need.",
+      "source": "https://aisb.dev/2027/mar/san-francisco/",
+      "deadline": "2027-01-17",
+      "dateLabel": "Apply by Jan 17, 2027",
+      "frameworks": [
+        "AI security",
+        "Threat modeling",
+        "Cloud security",
+        "AI risk"
+      ],
+      "tags": [
+        "San Francisco",
+        "Bootcamp",
+        "Full-time"
+      ],
+      "score": 96,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-aigt-spring-2027",
+      "title": "AI Governance Taskforce, Spring 2027",
+      "provider": "Arcadia Impact",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "Unpaid volunteer program",
+      "description": "Build an AI governance research portfolio through mentored team projects on frontier AI policy and risk. Designed for experienced professionals seeking to enter the field.",
+      "eligibility": "Remote worldwide, around 8 hours per week, March 29–June 18. Selection involves project application and interview.",
+      "source": "https://www.arcadiaimpact.org/aigt",
+      "deadline": "2027-01-25",
+      "dateLabel": "Apply by Jan 25, 2027",
+      "frameworks": [
+        "AI governance",
+        "AI risk",
+        "AI policy"
+      ],
+      "tags": [
+        "Remote",
+        "Part-time"
+      ],
+      "score": 98,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-pivotal-q2-2027",
+      "title": "Pivotal AI Safety Fellowship, 2027 Q2",
+      "provider": "Pivotal Research",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "£15,000–£18,000 stipend; travel and housing support",
+      "description": "Mentored research across technical AI governance, AI policy and safety, with a full-time research project and professional support.",
+      "eligibility": "Selective; relevant skills and alignment with a mentor. Primarily in-person in London, May 17–Aug 27; rare remote exceptions.",
+      "source": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+      "deadline": "2027-01-25",
+      "dateLabel": "Apply by Jan 25, 2027",
+      "frameworks": [
+        "AI governance",
+        "AI risk",
+        "AI safety"
+      ],
+      "tags": [
+        "London",
+        "Full-time",
+        "Paid fellowship"
+      ],
+      "score": 92,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-laish-winter-2027",
+      "title": "LAISH AI Safety Fellowship, Winter 2027",
+      "provider": "Lisbon AI Safety Hub",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "$0 participation",
+      "description": "Six-week project fellowship with governance topics including EU AI Act, compute oversight and international coordination, alongside a technical safety track.",
+      "eligibility": "Attend weekly in Lisbon; prior AI safety fundamentals course or equivalent experience; approximately five hours per week from Feb 2.",
+      "source": "https://www.lisbonaisafetyhub.org/fellowship",
+      "deadline": "2027-01-25",
+      "dateLabel": "Apply by Jan 25, 2027",
+      "frameworks": [
+        "AI governance",
+        "EU AI Act",
+        "AI evaluations"
+      ],
+      "tags": [
+        "Lisbon",
+        "Part-time"
+      ],
+      "score": 89,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-lawai-us-2027",
+      "title": "LawAI Summer Fellowship (US), 2027",
+      "provider": "Institute for Law & AI",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "$2,000/week subsidy; relocation support where eligible",
+      "description": "Mentored projects on US AI law and regulation, combining research, policy analysis and professional development.",
+      "eligibility": "US legal studies or comparable professional experience; full-time June 14–Aug 20. Washington, DC preferred; remote exceptions considered. Convening week required.",
+      "source": "https://law-ai.org/summer-fellowship-us/",
+      "deadline": "2027-01-29",
+      "dateLabel": "Apply by Jan 29, 2027",
+      "frameworks": [
+        "AI governance",
+        "AI regulation",
+        "US law"
+      ],
+      "tags": [
+        "Washington, DC",
+        "Full-time",
+        "Paid fellowship"
+      ],
+      "score": 91,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-lawai-legal-frontiers-2027",
+      "title": "LawAI Summer Research Fellowship (Legal Frontiers), 2027",
+      "provider": "Institute for Law & AI",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "$1,800/week US or £1,000/week EU/UK",
+      "description": "Research legal frameworks for AI and automated governance with a mentor; useful for practitioners with legal or interdisciplinary policy expertise.",
+      "eligibility": "Legal research skills or relevant academic/professional background; remote-first, full-time June 14–Aug 20. Required Washington, DC convening week.",
+      "source": "https://law-ai.org/srf-lf/",
+      "deadline": "2027-01-29",
+      "dateLabel": "Apply by Jan 29, 2027",
+      "frameworks": [
+        "AI governance",
+        "Automated governance",
+        "AI regulation"
+      ],
+      "tags": [
+        "Remote-first",
+        "Full-time",
+        "Paid fellowship"
+      ],
+      "score": 91,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-lawai-eu-2027",
+      "title": "LawAI Summer Research Fellowship (EU Law), 2027",
+      "provider": "Institute for Law & AI",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "£1,000/week stipend; relocation support where eligible",
+      "description": "Research EU AI regulation, national governance approaches and effective implementation of the EU AI Act.",
+      "eligibility": "Legal research knowledge and relevant experience; full-time June 28–Sep 3. Cambridge, UK preferred; remote arrangements considered. Convening week required.",
+      "source": "https://law-ai.org/srf-eu/",
+      "deadline": "2027-01-29",
+      "dateLabel": "Apply by Jan 29, 2027",
+      "frameworks": [
+        "AI governance",
+        "EU AI Act",
+        "AI regulation"
+      ],
+      "tags": [
+        "Cambridge, UK",
+        "Full-time",
+        "Paid fellowship"
+      ],
+      "score": 93,
+      "verifiedOn": "2026-12-29",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
     }
   ],
   "inactive": [],
