@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-27T20:39:56Z",
+  "lastChecked": "2026-12-29T00:37:37Z",
   "status": "partial",
   "note": "Unverified leads. Prices and eligibility must be confirmed on the official provider page.",
   "sources": [
@@ -123,8 +123,9 @@
     },
     {
       "name": "CertFirst promotion",
-      "ok": true,
-      "candidates": 4
+      "ok": false,
+      "candidates": 0,
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "name": "Cloud Security Alliance",
@@ -637,7 +638,7 @@
       "candidates": 0
     }
   ],
-  "newLeads": 0,
+  "newLeads": 3,
   "leads": [
     {
       "id": "02f8a2c0a3452ab0df",
@@ -660,8 +661,8 @@
       "deadlineHint": "2026-12-31",
       "publishedAt": "2026-12-15",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-27",
-      "lastChecked": "2026-12-27T20:39:51Z",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29T00:37:32Z",
       "fingerprint": "9a609ec4599fbb80da",
       "verified": false,
       "reviewRequired": true
@@ -687,8 +688,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-27",
-      "lastChecked": "2026-12-27T20:39:51Z",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29T00:37:33Z",
       "fingerprint": "0f674c069027e2f86a",
       "verified": false,
       "reviewRequired": true
@@ -714,8 +715,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-27",
-      "lastChecked": "2026-12-27T20:39:51Z",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29T00:37:33Z",
       "fingerprint": "13877866588bc39dcf",
       "verified": false,
       "reviewRequired": true
@@ -823,8 +824,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27",
-      "lastChecked": "2026-12-27T20:39:52Z",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29T00:37:34Z",
       "fingerprint": "e342a228723f211c27",
       "verified": false,
       "reviewRequired": true
@@ -1147,162 +1148,91 @@
       "reviewRequired": true
     },
     {
-      "id": "opportunity-r8t87jzuk6",
-      "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
-      "status": "expired",
-      "verified": false,
-      "reviewRequired": true,
-      "group": "Employer and program research",
-      "deadlineHint": null,
-      "url": "https://cnoinc.wd5.myworkdayjobs.com/en-US/Careers/job/Carmel-IN/Cyber-Security-IT-Intern---REMOTE_JR170419",
-      "title": "CNO Financial Cyber Security IT Intern, Remote",
-      "source": "CNO Financial Group",
-      "category": "Cybersecurity internship",
-      "topics": [
-        "Cybersecurity",
-        "Internship",
-        "Remote"
-      ],
-      "evidence": "Application page reported unavailable by visitor on 2026-11-12. Removed from active listings pending direct employer confirmation. Check https://careers.cnoinc.com/ for current roles.",
-      "priceHint": "Compensation not confirmed",
-      "score": 85
-    },
-    {
-      "id": "opportunity-c8tn3ecvrc",
-      "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
-      "status": "expired",
-      "verified": false,
-      "reviewRequired": true,
-      "group": "Employer and program research",
-      "deadlineHint": null,
-      "url": "https://careersus-shure.icims.com/jobs/4997/information-security-governance%2C-risk-%26-compliance-intern/job?in_iframe=1",
-      "title": "Shure Information Security GRC Intern, Summer 2027",
-      "source": "Shure",
-      "category": "GRC internship",
-      "topics": [
-        "GRC",
-        "Audit",
-        "Internship"
-      ],
-      "evidence": "Employer application returned HTTP 410 on 2026-12-04. Check employer careers page for new openings.",
-      "priceHint": "Paid; amount not listed",
-      "score": 82,
-      "lastChecked": "2026-12-04T23:15:08Z",
-      "linkStatus": 410
-    },
-    {
-      "id": "opportunity-w4s2s428df",
-      "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
-      "status": "needs_review",
-      "verified": false,
-      "reviewRequired": true,
-      "group": "Employer and program research",
-      "deadlineHint": null,
-      "url": "https://www.indeed.com/q-remote-entry-level-cybersecurity-internship-jobs.html",
-      "title": "Symetra IT Risk Analyst Internship, Summer 2027 (remote)",
-      "source": "Symetra via Indeed",
-      "category": "IT risk internship",
-      "topics": [
-        "GRC",
-        "IT risk",
-        "Third-party risk",
-        "Remote"
-      ],
-      "evidence": "Job aggregator lists paid 12-week remote summer 2027 IT risk internship at $22-$25/hour. Employer direct link and current application status not yet confirmed.",
-      "priceHint": "$22–$25/hour reported",
-      "score": 75,
-      "lastChecked": "2026-12-27T20:39:37Z",
-      "linkStatus": 403
-    },
-    {
-      "id": "research-2",
-      "url": "https://learn.mastermindassurance.com/collections/products?view=all",
-      "firstSeen": "2026-11-12",
-      "score": 75,
-      "title": "Mastermind ISO/IEC 27701:2025 Lead Auditor, training plus exam",
-      "source": "Mastermind Assurance",
-      "category": "Low-cost ISO privacy auditor training",
-      "topics": [
-        "ISO 27701",
-        "Privacy"
-      ],
-      "status": "pending_verification",
-      "priceHint": "$99",
-      "deadlineHint": null,
-      "lastSeen": "2026-11-12",
-      "evidence": "Official catalog lists $99 training and exam for Mastermind-issued credential. Regular price, NOT a discount or PECB/CQI-IRCA credential.",
-      "verified": false,
-      "reviewRequired": true,
-      "group": "Research intake"
-    },
-    {
-      "id": "research-1",
-      "url": "https://learn.mastermindassurance.com/",
-      "firstSeen": "2026-11-12",
-      "score": 75,
-      "title": "Mastermind ISO/IEC 42001:2023 Lead Auditor, training plus exam",
-      "source": "Mastermind Assurance",
-      "category": "Low-cost ISO AI governance auditor training",
-      "topics": [
-        "ISO 42001",
-        "AI governance"
-      ],
-      "status": "pending_verification",
-      "priceHint": "$99",
-      "deadlineHint": null,
-      "lastSeen": "2026-11-12",
-      "evidence": "Official catalog lists $99 training and exam for Mastermind-issued credential. Regular price, NOT a discount or PECB/CQI-IRCA credential.",
-      "verified": false,
-      "reviewRequired": true,
-      "group": "Research intake"
-    },
-    {
-      "id": "research-0",
-      "url": "https://learn.mastermindassurance.com/collections/products",
-      "firstSeen": "2026-11-12",
-      "score": 75,
+      "id": "d6197e23daec11dbc4",
       "title": "Mastermind ISO/IEC 27001:2022 Lead Auditor, training plus exam",
       "source": "Mastermind Assurance",
+      "url": "https://learn.mastermindassurance.com/collections/products",
       "category": "Low-cost ISO auditor training and provider credential",
       "topics": [
         "ISO 27001",
         "IT audit"
       ],
+      "group": "Research intake",
       "status": "pending_verification",
+      "score": 75,
+      "why": [
+        "Research intake",
+        "Official provider link",
+        "Awaiting terms verification"
+      ],
+      "evidence": "Official catalog lists $99 training and exam for Mastermind-issued credential. Regular price, NOT a discount or PECB/CQI-IRCA credential.",
       "priceHint": "$99",
       "deadlineHint": null,
-      "lastSeen": "2026-11-12",
-      "evidence": "Official catalog lists $99 training and exam for Mastermind-issued credential. Regular price, NOT a discount or PECB/CQI-IRCA credential.",
+      "publishedAt": null,
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-12-29",
+      "lastChecked": null,
+      "fingerprint": "d6197e23daec11dbc4",
       "verified": false,
-      "reviewRequired": true,
-      "group": "Research intake"
+      "reviewRequired": true
     },
     {
-      "id": "opportunity-9j4fj3gizy",
-      "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
-      "status": "needs_review",
-      "verified": false,
-      "reviewRequired": true,
-      "group": "Employer and program research",
-      "deadlineHint": null,
-      "url": "https://www.securityindustry.org/professional-development/security-systems-technician-apprenticeship-program/",
-      "title": "SIA Security Systems Technician Apprenticeship",
-      "source": "Security Industry Association",
-      "category": "Paid apprenticeship",
+      "id": "e7e880e00e46dcea03",
+      "title": "Mastermind ISO/IEC 42001:2023 Lead Auditor, training plus exam",
+      "source": "Mastermind Assurance",
+      "url": "https://learn.mastermindassurance.com/",
+      "category": "Low-cost ISO AI governance auditor training",
       "topics": [
-        "Apprenticeship",
-        "Networking",
-        "Cybersecurity"
+        "ISO 42001",
+        "AI governance"
       ],
-      "evidence": "Official program page invites applications to paid 12-month apprenticeship; physical security systems technician role, with IT and GRC training. Employer placement varies.",
-      "priceHint": "Paid apprenticeship; amount varies",
-      "score": 69,
-      "lastChecked": "2026-12-27T20:39:37Z",
-      "linkStatus": 403
+      "group": "Research intake",
+      "status": "pending_verification",
+      "score": 75,
+      "why": [
+        "Research intake",
+        "Official provider link",
+        "Awaiting terms verification"
+      ],
+      "evidence": "Official catalog lists $99 training and exam for Mastermind-issued credential. Regular price, NOT a discount or PECB/CQI-IRCA credential.",
+      "priceHint": "$99",
+      "deadlineHint": null,
+      "publishedAt": null,
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-12-29",
+      "lastChecked": null,
+      "fingerprint": "e7e880e00e46dcea03",
+      "verified": false,
+      "reviewRequired": true
+    },
+    {
+      "id": "8a2ae79c426247441b",
+      "title": "Mastermind ISO/IEC 27701:2025 Lead Auditor, training plus exam",
+      "source": "Mastermind Assurance",
+      "url": "https://learn.mastermindassurance.com/collections/products?view=all",
+      "category": "Low-cost ISO privacy auditor training",
+      "topics": [
+        "ISO 27701",
+        "Privacy"
+      ],
+      "group": "Research intake",
+      "status": "pending_verification",
+      "score": 75,
+      "why": [
+        "Research intake",
+        "Official provider link",
+        "Awaiting terms verification"
+      ],
+      "evidence": "Official catalog lists $99 training and exam for Mastermind-issued credential. Regular price, NOT a discount or PECB/CQI-IRCA credential.",
+      "priceHint": "$99",
+      "deadlineHint": null,
+      "publishedAt": null,
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-12-29",
+      "lastChecked": null,
+      "fingerprint": "8a2ae79c426247441b",
+      "verified": false,
+      "reviewRequired": true
     },
     {
       "id": "24e31f134f0ebed27e",
@@ -1476,8 +1406,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-27",
-      "lastChecked": "2026-12-27T20:39:50Z",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29T00:37:31Z",
       "fingerprint": "fee9008380c270efaa",
       "verified": false,
       "reviewRequired": true
@@ -1684,8 +1614,8 @@
       "deadlineHint": null,
       "publishedAt": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-27",
-      "lastChecked": "2026-12-27T20:39:51Z",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29T00:37:33Z",
       "fingerprint": "f802da8553d3b53c2e",
       "verified": false,
       "reviewRequired": true
@@ -1735,8 +1665,8 @@
       "deadlineHint": "2027-01-24",
       "publishedAt": null,
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-27",
-      "lastChecked": "2026-12-27T20:39:49Z",
+      "lastSeen": "2026-12-29",
+      "lastChecked": "2026-12-29T00:37:31Z",
       "fingerprint": "4facbad5e3f2dba998",
       "verified": false,
       "reviewRequired": true
