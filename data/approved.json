@@ -1843,6 +1843,162 @@
       "verificationMethod": "official_provider_terms_review",
       "publicationStatus": "active",
       "featured": false
+    },
+    {
+      "id": "curated-isaca-emerging",
+      "title": "2027 Emerging Trends Working Group",
+      "provider": "ISACA",
+      "category": "GRC",
+      "kind": "Volunteer",
+      "price": "Unpaid volunteer",
+      "description": "Research emerging technology trends.",
+      "eligibility": "Online task force; sign in to confirm eligibility; 20 CE credits.",
+      "source": "https://engage.isaca.org/volunteeropportunities",
+      "deadline": "2027-01-04",
+      "dateLabel": "Apply by 2027-01-04",
+      "frameworks": [
+        "GRC",
+        "Cybersecurity"
+      ],
+      "tags": [
+        "Volunteer"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-isaca-crosswalk",
+      "title": "2027 CMMI Crosswalk Review Group: Security Bundle",
+      "provider": "ISACA",
+      "category": "GRC",
+      "kind": "Volunteer",
+      "price": "Unpaid volunteer",
+      "description": "Review security crosswalks.",
+      "eligibility": "Sign in to confirm eligibility; 10 CE credits.",
+      "source": "https://engage.isaca.org/volunteeropportunities",
+      "deadline": "2027-01-15",
+      "dateLabel": "Apply by 2027-01-15",
+      "frameworks": [
+        "GRC",
+        "Cybersecurity"
+      ],
+      "tags": [
+        "Volunteer"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-isaca-compliance",
+      "title": "2027 Chapter Compliance Advisory Group",
+      "provider": "ISACA",
+      "category": "GRC",
+      "kind": "Volunteer",
+      "price": "Unpaid volunteer",
+      "description": "Support chapter compliance initiatives.",
+      "eligibility": "Online task force; sign in to confirm eligibility; 20 CE credits.",
+      "source": "https://engage.isaca.org/volunteeropportunities",
+      "deadline": "2027-01-17",
+      "dateLabel": "Apply by 2027-01-17",
+      "frameworks": [
+        "GRC",
+        "Cybersecurity"
+      ],
+      "tags": [
+        "Volunteer"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-isc2-cpb",
+      "title": "CyberPeace Builders",
+      "provider": "ISC2",
+      "category": "GRC",
+      "kind": "Volunteer",
+      "price": "Unpaid volunteer",
+      "description": "Support nonprofit cybersecurity through task-based volunteering.",
+      "eligibility": "ISC2 membership, private-sector employment and at least one year of experience required.",
+      "source": "https://www.isc2.org/volunteer/volunteer-opportunities/cyberpeace-builders",
+      "deadline": null,
+      "dateLabel": "Ongoing interest registration",
+      "frameworks": [
+        "GRC",
+        "Cybersecurity"
+      ],
+      "tags": [
+        "Volunteer"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-501secure",
+      "title": "Cybersecurity GRC Analyst Volunteer",
+      "provider": "501Secure",
+      "category": "GRC",
+      "kind": "Volunteer",
+      "price": "Unpaid volunteer",
+      "description": "Remote project-based nonprofit GRC consulting.",
+      "eligibility": "US citizenship and residency; consulting requires 15 years combined IT/security experience; alternative graduate pathway with five years relevant IT experience.",
+      "source": "https://www.501secure.org/volunteer",
+      "deadline": null,
+      "dateLabel": "Ongoing interest registration",
+      "frameworks": [
+        "GRC",
+        "Cybersecurity"
+      ],
+      "tags": [
+        "Volunteer"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-ciso-council",
+      "title": "Content and Research Volunteer",
+      "provider": "Global CISO Council",
+      "category": "GRC",
+      "kind": "Volunteer",
+      "price": "Unpaid volunteer",
+      "description": "Contribute research, whitepapers and case studies.",
+      "eligibility": "Flexible commitment; many roles open to nonmembers.",
+      "source": "https://globalcisocouncil.org/volunteer-with-global-ciso-council/",
+      "deadline": null,
+      "dateLabel": "Ongoing interest registration",
+      "frameworks": [
+        "GRC",
+        "Cybersecurity"
+      ],
+      "tags": [
+        "Volunteer"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
     }
   ],
   "inactive": [],
