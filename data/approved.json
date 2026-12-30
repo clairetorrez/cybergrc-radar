@@ -1726,6 +1726,123 @@
       "verificationMethod": "official_provider_terms_review",
       "publicationStatus": "active",
       "featured": false
+    },
+    {
+      "id": "curated-csa-scholarship-2027",
+      "title": "DoD Cyber Service Academy (CSA), 2027–28",
+      "provider": "Department of Defense / Cyber Service Academy",
+      "category": "Cybersecurity education",
+      "kind": "Scholarship",
+      "price": "Full tuition and fees; $24,000–$34,000 annual stipend depending on degree level",
+      "description": "Scholarship-for-service with educational funding and paid summer internship opportunities.",
+      "eligibility": "US citizens in eligible cyber programs at participating institutions; clearance eligibility; civilian service commitment of one year per year funded. Confirm campus-specific deadlines.",
+      "source": "https://iseai.gmu.edu/initiatives/cyber-service-academy/",
+      "deadline": "2027-01-31",
+      "startDate": "2026-10-01",
+      "dateLabel": "Apply by 2027-01-31",
+      "frameworks": [
+        "Cybersecurity",
+        "GRC"
+      ],
+      "tags": [
+        "Federal service",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "score": 95,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-sfs-uah-scholarship-2027",
+      "title": "CyberCorps Scholarship for Service, Fall 2027 (UAH)",
+      "provider": "NSF / University of Alabama in Huntsville",
+      "category": "Cybersecurity education",
+      "kind": "Scholarship",
+      "price": "Full tuition; $27,000 undergraduate or $37,000 graduate annual stipend",
+      "description": "Cybersecurity degree funding and professional development support with government service obligation.",
+      "eligibility": "Eligible UAH cybersecurity-related degree students; internship and post-graduation government employment required.",
+      "source": "https://www.uah.edu/ccre/news/20574-uah-ccre-opens-applications-nov-15-for-cybersecurity-scholarships-starting-fall-2027-semester",
+      "deadline": "2027-01-27",
+      "startDate": "2026-11-15",
+      "dateLabel": "Apply by 2027-01-27",
+      "frameworks": [
+        "Cybersecurity",
+        "GRC"
+      ],
+      "tags": [
+        "Federal service",
+        "Undergraduate",
+        "Graduate",
+        "University-specific"
+      ],
+      "score": 95,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-fsisac-scholarship-2027",
+      "title": "Future Leaders in Cyber Scholarship, 2027–28",
+      "provider": "FS-ISAC",
+      "category": "Cybersecurity education",
+      "kind": "Scholarship",
+      "price": "$10,000",
+      "description": "Merit-based scholarship, mentorship, summit attendance and learning access.",
+      "eligibility": "Post-secondary cybersecurity or related field students; consult provider application criteria.",
+      "source": "https://www.fsisac.com/scholarship",
+      "deadline": "2027-03-08",
+      "startDate": "2026-11-25",
+      "dateLabel": "Apply by 2027-03-08",
+      "frameworks": [
+        "Cybersecurity",
+        "GRC"
+      ],
+      "tags": [
+        "Mentorship",
+        "Financial services"
+      ],
+      "score": 95,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-isc2-scholarship-2027",
+      "title": "Academic Cybersecurity Scholarships, 2027",
+      "provider": "Center for Cyber Safety and Education / ISC2",
+      "category": "Cybersecurity education",
+      "kind": "Scholarship",
+      "price": "$3,000 associate; $5,000 undergraduate or graduate",
+      "description": "Academic funding for cybersecurity, risk management, governance and related security disciplines.",
+      "eligibility": "Minimum 2.5 GPA; eligible program by September 2027; international, online and part-time students eligible.",
+      "source": "https://www.iamcybersafe.org/s/academic-scholarships",
+      "deadline": "2027-03-15",
+      "startDate": "2027-01-15",
+      "dateLabel": "Opens 2027-01-15 · Apply by 2027-03-15",
+      "frameworks": [
+        "Cybersecurity",
+        "GRC"
+      ],
+      "tags": [
+        "International",
+        "Online eligible",
+        "Undergraduate",
+        "Graduate"
+      ],
+      "score": 95,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
     }
   ],
   "inactive": [],
