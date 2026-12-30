@@ -610,7 +610,7 @@ async function loadEvents(){
     $('clubEventsList').innerHTML=club.map(e=>'<article><small>'+esc(radarDate(e.startDate))+'</small><a target="_blank" rel="noopener noreferrer" href="'+esc(e.source)+'">'+esc(e.title)+' ↗</a><p>'+esc(e.description||'')+'</p></article>').join('')||'<p>No upcoming club events are currently listed.</p>';
   }catch(err){$('clubEventsList').textContent='Club event schedule is currently unavailable.'}
 }
-loadEvents();
+loadEvents().then(async()=>{try{const res=await fetch('https://kdy38xjib7.execute-api.us-west-2.amazonaws.com/api/region-events/all.ics');if(!res.ok)return;const raw=(await res.text()).replace(/\r?\n[ \t]/g,'');const items=raw.split('BEGIN:VEVENT').slice(1).map(block=>{const field=k=>{const line=block.split(/\r?\n/).find(l=>l.startsWith(k+':')||l.startsWith(k+';'));return line?line.slice(line.indexOf(':')+1):''};const start=field('DTSTART'),date=start.slice(0,8).replace(/^(\d{4})(\d{2})(\d{2})$/,'$1-$2-$3');return {date,title:field('SUMMARY').replace(/\\,/g,','),url:field('URL'),start}}).filter(e=>e.title&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)&&e.date>=day).sort((a,b)=>a.start.localeCompare(b.start));if(items.length)$('clubEventsList').innerHTML=items.slice(0,10).map(e=>'<article><small>'+esc(radarDate(e.date))+'</small><a target="_blank" rel="noopener noreferrer" href="'+esc(/^https:\/\//i.test(e.url)?e.url:'https://grcengclub.com/events')+'">'+esc(e.title)+' ↗</a></article>').join('')}catch(e){console.warn('Live club calendar unavailable; retaining published snapshot',e)}});
 async function loadApprovedOffers(){
   try {
     const response=await fetch('data/approved.json?check='+Date.now(),{cache:'no-store'});
