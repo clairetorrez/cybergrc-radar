@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastChecked": "2026-12-29T22:13:28Z",
+  "lastChecked": "2026-12-30",
   "offers": [
     {
       "id": "curated-microsoft-ignite-free-exam-2026",
@@ -1388,6 +1388,150 @@
       "verificationMethod": "official_provider_terms_review",
       "publicationStatus": "active",
       "featured": false
+    },
+    {
+      "id": "curated-paragon-2027",
+      "title": "Paragon Policy Fellowship, Spring 2027",
+      "provider": "Paragon",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "Unpaid volunteer fellowship",
+      "description": "Technology policy research for state and local government, including AI governance and cybersecurity.",
+      "eligibility": "US-based students or graduates within one year, authorized to work in US; 8–10 hours/week, Jan 27–Apr 23.",
+      "source": "https://www.paragonfellowship.org/students",
+      "deadline": "2027-01-01",
+      "dateLabel": "Apply by 2027-01-01",
+      "frameworks": [
+        "AI governance",
+        "Cybersecurity",
+        "Technology policy"
+      ],
+      "tags": [
+        "Remote",
+        "Part-time",
+        "Student eligible"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-public-ai-governance-2027",
+      "title": "Public AI Governance Policy Fellow",
+      "provider": "Public AI Network",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "$1,000 honorarium",
+      "description": "Develop AI governance policy recommendations and resources for policymakers.",
+      "eligibility": "DC-area early or mid-career applicants; 3–5 hours/week, February–August.",
+      "source": "https://publicai.network/jobs/ai-governance-policy-fellow/",
+      "deadline": "2027-01-15",
+      "dateLabel": "Apply by 2027-01-15",
+      "frameworks": [
+        "AI governance",
+        "AI policy"
+      ],
+      "tags": [
+        "Hybrid",
+        "Part-time",
+        "Paid fellowship"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-public-ai-security-2027",
+      "title": "Public AI Safety & Security Fellow",
+      "provider": "Public AI Network",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "$1,000 honorarium",
+      "description": "Research AI safety frameworks, security and deployment risk policy.",
+      "eligibility": "DC-area early or mid-career applicants; 3–5 hours/week, February–August.",
+      "source": "https://publicai.network/jobs/ai-safety-security-fellow/",
+      "deadline": "2027-01-15",
+      "dateLabel": "Apply by 2027-01-15",
+      "frameworks": [
+        "AI security",
+        "AI risk",
+        "AI governance"
+      ],
+      "tags": [
+        "Hybrid",
+        "Part-time",
+        "Paid fellowship"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-data-society-2027",
+      "title": "New Futures Fellowship, 2027",
+      "provider": "Data & Society",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "$10,000 stipend (1099)",
+      "description": "Develop and publish an AI industrial policy brief.",
+      "eligibility": "US residents with policy experience; about 4 hours/week, April 12–December 10; two required in-person meetings.",
+      "source": "https://job-boards.greenhouse.io/datasocietyresearchinstitute/jobs/8949005002",
+      "deadline": "2027-01-15",
+      "dateLabel": "Apply by 2027-01-15",
+      "frameworks": [
+        "AI policy",
+        "AI governance"
+      ],
+      "tags": [
+        "Remote",
+        "Part-time",
+        "Paid fellowship",
+        "Travel required"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-fig-2027",
+      "title": "Future Impact Group Spring 2027 Fellowship",
+      "provider": "Future Impact Group",
+      "category": "AI governance",
+      "kind": "Fellowship",
+      "price": "$2,000 stipend",
+      "description": "Mentored AI governance and related research projects; applications open January 4.",
+      "eligibility": "Project-specific eligibility; typically 8–10 hours/week, March 15–June 11. Stage 1 due January 26; stage 2 January 31.",
+      "source": "https://futureimpact.group/",
+      "deadline": "2027-01-26",
+      "dateLabel": "Apply by 2027-01-26",
+      "frameworks": [
+        "AI governance",
+        "AI risk"
+      ],
+      "tags": [
+        "Remote",
+        "Part-time",
+        "Paid fellowship"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false,
+      "startDate": "2027-01-04"
     }
   ],
   "inactive": [],
