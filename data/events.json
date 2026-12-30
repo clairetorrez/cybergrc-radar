@@ -1,7 +1,50 @@
 {
   "version": 1,
   "lastChecked": "2026-12-29",
-  "events": [],
+  "events": [
+    {
+      "id": "weekly-qa",
+      "title": "Weekly Live Q&A with AJ Yawn",
+      "startDate": "2027-01-04",
+      "deadline": "2027-01-04",
+      "source": "https://www.patreon.com/cw/GRCEngineeringClub/chats",
+      "description": "11:00 AM ET · Weekly Q&A",
+      "provider": "GRC Engineering Club",
+      "kind": "Event",
+      "frameworks": [
+        "GRC"
+      ],
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "jascon",
+      "title": "JASCON: Compliance as a Verifiable Object Graph",
+      "startDate": "2027-01-13",
+      "deadline": "2027-01-13",
+      "source": "https://cert.grcengclub.com/events/jascon-live",
+      "description": "11:00 AM ET · Academy workshop",
+      "provider": "GRC Engineering Club",
+      "kind": "Event",
+      "frameworks": [
+        "GRC"
+      ],
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "tprm-hackathon",
+      "title": "Trust, but Automate: A TPRM Hackathon",
+      "startDate": "2027-02-20",
+      "deadline": "2027-02-20",
+      "source": "https://cert.grcengclub.com/events/trust-but-automate-hackathon",
+      "description": "11:00 AM–5:00 PM ET · Academy workshop",
+      "provider": "GRC Engineering Club",
+      "kind": "Event",
+      "frameworks": [
+        "GRC"
+      ],
+      "verifiedOn": "2026-12-30"
+    }
+  ],
   "sourceHealth": [
     {
       "source": "SANS Cyber Solutions Fest",
