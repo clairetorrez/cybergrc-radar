@@ -1532,6 +1532,200 @@
       "publicationStatus": "active",
       "featured": false,
       "startDate": "2027-01-04"
+    },
+    {
+      "id": "curated-intuit-intern-2027",
+      "title": "Cybersecurity Compliance Intern, Summer 2027",
+      "provider": "Intuit",
+      "category": "GRC engineering",
+      "kind": "Internship",
+      "price": "$45.50–$82/hr",
+      "description": "Control mapping, evidence automation, AI compliance and audit support.",
+      "eligibility": "Enrolled degree-seeking students; hybrid Mountain View, CA; 12 weeks starting May 17 or June 14.",
+      "source": "https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192",
+      "dateLabel": "Summer 2027 · deadline not published",
+      "frameworks": [
+        "ISO 27001",
+        "ISO 42001",
+        "PCI DSS",
+        "SOC 2"
+      ],
+      "tags": [
+        "Hybrid",
+        "Paid",
+        "Student eligible"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-echelon-intern-2027",
+      "title": "Risk Advisory GRC Intern, Summer 2027",
+      "provider": "Echelon Risk + Cyber",
+      "category": "GRC",
+      "kind": "Internship",
+      "price": "$15–$20/hr",
+      "description": "Client assessments, evidence review, vendor risk and AI governance.",
+      "eligibility": "US work authorization without sponsorship; university students in final three semesters; remote, 20–25 hours/week, June 7–August 12.",
+      "source": "https://echeloncyber.applicantpro.com/jobs/4241204",
+      "dateLabel": "Summer 2027 · deadline not published",
+      "frameworks": [
+        "CMMC",
+        "NIST",
+        "PCI DSS",
+        "ISO 42001",
+        "TPRM"
+      ],
+      "tags": [
+        "Remote",
+        "Paid",
+        "Part-time",
+        "Student eligible"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-lucid-intern-2027",
+      "title": "AI Strategy and Governance Intern, Summer 2027",
+      "provider": "Lucid Motors",
+      "category": "AI governance",
+      "kind": "Internship",
+      "price": "$53–$72/hr",
+      "description": "AI inventory, risk tiering, governance workflows and responsible AI policies.",
+      "eligibility": "Relevant graduate program enrollment; onsite Newark, CA; 12 weeks starting May or June.",
+      "source": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007",
+      "dateLabel": "Summer 2027 · deadline not published",
+      "frameworks": [
+        "AI governance",
+        "ISO 42001",
+        "NIST AI RMF"
+      ],
+      "tags": [
+        "Onsite",
+        "Paid",
+        "Graduate students"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-ey-intern-2027",
+      "title": "Technology Risk Assurance Intern, Summer 2027",
+      "provider": "EY",
+      "category": "IT audit",
+      "kind": "Internship",
+      "price": "Compensation not confirmed",
+      "description": "Technology risk experience within assurance practice.",
+      "eligibility": "Multiple US locations including San Diego; consult posting for degree and other requirements.",
+      "source": "https://eyglobal.yello.co/jobs/1h3w3W7pPvlEMMTcAUMkPA?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "dateLabel": "Summer 2027 · deadline not published",
+      "frameworks": [
+        "IT audit",
+        "Technology risk"
+      ],
+      "tags": [
+        "Student eligible",
+        "Multiple locations"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-santander-intern-2027",
+      "title": "Technology Risk Management Summer Intern, 2027",
+      "provider": "Santander",
+      "category": "Technology risk",
+      "kind": "Internship",
+      "price": "Compensation not confirmed",
+      "description": "Technology, cybersecurity and AI risk oversight and reporting automation.",
+      "eligibility": "Undergraduates graduating May or June 2028; Dallas; starts June 2027.",
+      "source": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/XMLNAME-2027-Technology-Risk-Management-Summer-Intern_Req1642709",
+      "dateLabel": "Summer 2027 · deadline not published",
+      "frameworks": [
+        "Technology risk",
+        "AI risk"
+      ],
+      "tags": [
+        "Student eligible",
+        "Dallas"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-sas-intern-2027",
+      "title": "AI Governance & Policy Intern, Summer 2027",
+      "provider": "SAS",
+      "category": "AI governance",
+      "kind": "Internship",
+      "price": "Compensation not confirmed",
+      "description": "AI regulation research and control mapping.",
+      "eligibility": "Undergraduates graduating December 2027 or later; hybrid Cary, NC; May 18–August 6.",
+      "source": "https://careers-sas.icims.com/jobs/42783/summer-2027---ai-governance-%26-policy-intern/job?in_iframe=1",
+      "dateLabel": "Summer 2027 · deadline not published",
+      "frameworks": [
+        "EU AI Act",
+        "ISO 42001",
+        "NIST AI RMF"
+      ],
+      "tags": [
+        "Hybrid",
+        "Student eligible"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
+    },
+    {
+      "id": "curated-proofpoint-intern-2027",
+      "title": "AI Platform Engineer Intern, Enterprise AI Enablement",
+      "provider": "Proofpoint",
+      "category": "AI security",
+      "kind": "Internship",
+      "price": "Compensation not confirmed",
+      "description": "Enterprise AI platform access controls, data governance and vendor security assessments.",
+      "eligibility": "Relevant bachelor's degree enrollment; full-time 12-week summer internship in Sunnyvale, CA.",
+      "source": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
+      "dateLabel": "Summer 2027 · deadline not published",
+      "frameworks": [
+        "AI governance",
+        "IAM",
+        "TPRM"
+      ],
+      "tags": [
+        "Student eligible",
+        "Full-time"
+      ],
+      "score": 90,
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "curated_official_offer",
+      "verificationMethod": "official_provider_terms_review",
+      "publicationStatus": "active",
+      "featured": false
     }
   ],
   "inactive": [],
