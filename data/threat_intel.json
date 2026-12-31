@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "sourcesChecked": null,
+  "sourcesChecked": 5,
   "sourcesTotal": 5,
   "items": [
     {
@@ -43,6 +43,18 @@
         {
           "name": "CISA KEV",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160616"
         }
       ],
       "score": 96
@@ -79,6 +91,14 @@
         {
           "name": "Citrix advisory",
           "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+        },
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/citrix-endpoint-management-cloud-breach-customer-credentials/"
         }
       ],
       "score": 93
@@ -160,9 +180,138 @@
         {
           "name": "Google disclosure",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+        },
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/google-confirms-gemini-4-model-code-theft-testing-environment/"
         }
       ],
       "score": 86
+    },
+    {
+      "id": "kev-09978038c9b6e982f3",
+      "title": "Ping Identity: 1 known exploited vulnerability",
+      "organization": "Ping Identity",
+      "date": "2026-12-17",
+      "category": "Exploited vulnerability",
+      "status": "Confirmed",
+      "summary": "CISA added PingAM to its known exploited vulnerabilities catalog. CVE-2026-133146.",
+      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2026-12-20 (where applicable).",
+      "factors": {
+        "impact": 30,
+        "scope": 25,
+        "urgency": 20,
+        "confidence": 10
+      },
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "id": "kev-76fd8d4e84a9173cb3",
+      "title": "Halo Service Solutions: 1 known exploited vulnerability",
+      "organization": "Halo Service Solutions",
+      "date": "2026-12-31",
+      "category": "Exploited vulnerability",
+      "status": "Confirmed",
+      "summary": "CISA added HaloPSA to its known exploited vulnerabilities catalog. CVE-2026-160777.",
+      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2027-01-03 (where applicable).",
+      "factors": {
+        "impact": 36,
+        "scope": 18,
+        "urgency": 20,
+        "confidence": 10
+      },
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "id": "kev-714b4162a5885c8270",
+      "title": "Mitel: 8 known exploited vulnerabilities",
+      "organization": "Mitel",
+      "date": "2026-12-18",
+      "category": "Exploited vulnerability",
+      "status": "Confirmed",
+      "summary": "CISA added MiCollab, MiCollab and MiVoice to its known exploited vulnerabilities catalog. CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146888, CVE-2026-155111, CVE-2026-155112, CVE-2026-155117.",
+      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2026-12-21 (where applicable).",
+      "factors": {
+        "impact": 36,
+        "scope": 18,
+        "urgency": 20,
+        "confidence": 10
+      },
+      "cves": [
+        "CVE-2026-146857",
+        "CVE-2026-146859",
+        "CVE-2026-146868",
+        "CVE-2026-146879",
+        "CVE-2026-146888",
+        "CVE-2026-155111",
+        "CVE-2026-155112",
+        "CVE-2026-155117"
+      ],
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857"
+        }
+      ],
+      "score": 84
     },
     {
       "id": "zoho-2026-12",
@@ -203,9 +352,156 @@
         {
           "name": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+        },
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/zoho-social-engineering-customer-data-breach/"
         }
       ],
       "score": 81
+    },
+    {
+      "id": "rss-dfc2bca2489a669a86",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "organization": "",
+      "date": "2026-12-31",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 18,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "id": "kev-191e8b6b2f4bfcf755",
+      "title": "GLPI Project / Teclib: 1 known exploited vulnerability",
+      "organization": "GLPI Project / Teclib",
+      "date": "2026-12-29",
+      "category": "Exploited vulnerability",
+      "status": "Confirmed",
+      "summary": "CISA added GLPI to its known exploited vulnerabilities catalog. CVE-2020-15175.",
+      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2027-01-01 (where applicable).",
+      "factors": {
+        "impact": 30,
+        "scope": 18,
+        "urgency": 20,
+        "confidence": 10
+      },
+      "cves": [
+        "CVE-2020-15175"
+      ],
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "id": "rss-4366badecf792280f1",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "organization": "",
+      "date": "2026-12-29",
+      "category": "Exploited vulnerability",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Check whether affected products are in use and assess patch and detection priorities.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 18,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "id": "kev-316e1b3a30582d1c5d",
+      "title": "Six Apart: 1 known exploited vulnerability",
+      "organization": "Six Apart",
+      "date": "2026-12-28",
+      "category": "Exploited vulnerability",
+      "status": "Confirmed",
+      "summary": "CISA added Movable Type to its known exploited vulnerabilities catalog. CVE-2026-139968.",
+      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2026-12-31 (where applicable).",
+      "factors": {
+        "impact": 30,
+        "scope": 18,
+        "urgency": 20,
+        "confidence": 10
+      },
+      "cves": [
+        "CVE-2026-139968"
+      ],
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "id": "kev-19e74793715c3c5df6",
+      "title": "Acronis: 2 known exploited vulnerabilities",
+      "organization": "Acronis",
+      "date": "2026-12-18",
+      "category": "Exploited vulnerability",
+      "status": "Confirmed",
+      "summary": "CISA added Acronis Backup to its known exploited vulnerabilities catalog. CVE-2026-152070, CVE-2026-152079.",
+      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2027-01-01 (where applicable).",
+      "factors": {
+        "impact": 30,
+        "scope": 18,
+        "urgency": 20,
+        "confidence": 10
+      },
+      "cves": [
+        "CVE-2026-152070",
+        "CVE-2026-152079"
+      ],
+      "sources": [
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615"
+        }
+      ],
+      "score": 78
     },
     {
       "id": "apple-safepay-2026-12",
@@ -244,6 +540,702 @@
         }
       ],
       "score": 75
+    },
+    {
+      "id": "rss-58bff2b7022783af72",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "organization": "",
+      "date": "2026-12-31",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+        }
+      ],
+      "score": 72
+    },
+    {
+      "id": "rss-a0e6c74281d2bda127",
+      "title": "ezTaxReturn Reports Data Breach Exposing Social Security Numbers and W-2 Data of 2.6 Million Customers",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/eztaxreturn-data-breach-2-6-million-customers/"
+        }
+      ],
+      "score": 72
+    },
+    {
+      "id": "rss-f53baef802229638e1",
+      "title": "Baylor Scott & White Confirms Data Breach Affecting 8.78 Million People, Including Nearly 8 Million Texans",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/baylor-scott-white-data-breach-8-78-million/"
+        }
+      ],
+      "score": 72
+    },
+    {
+      "id": "rss-dd21212e1348c61c0b",
+      "title": "North Korea Stole a Record $6.95 Billion in Crypto in 2026, South Korea’s NIS Says",
+      "organization": "",
+      "date": "2026-12-29",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/cyber-attacks/north-korea-record-6-95-billion-crypto-theft-2026-nis/"
+        }
+      ],
+      "score": 72
+    },
+    {
+      "id": "rss-f6384222061c1a87cd",
+      "title": "OhioHealth Confirms Data Breach Exposed Personal Information of About 3 Million Patients and Providers",
+      "organization": "",
+      "date": "2026-12-29",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/ohiohealth-data-breach-3-million-patients-providers/"
+        }
+      ],
+      "score": 72
+    },
+    {
+      "id": "rss-58c9aaacdb16caa325",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "organization": "",
+      "date": "2026-12-31",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-c5cb9461d63391a2be",
+      "title": "TUI Airways Confirms Passenger Data Breach Through Flight Booking Supplier",
+      "organization": "",
+      "date": "2026-12-31",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/tui-airways-flight-reservation-data-breach/"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-08226f8f9e109994c2",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 14,
+        "urgency": 18,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-730228ec4da37a719e",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Vulnerability",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review affected assets and available vendor mitigations; verify whether exploitation is documented.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-3bc5bd7cdf77401266",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "organization": "",
+      "date": "2026-12-29",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-ba7a27e1f7ba03a5a3",
+      "title": "Simpology Delays Loanapp Restoration to December 29 After Cyberattack, AMP Bank Says About 4,950 People Affected",
+      "organization": "",
+      "date": "2026-12-29",
+      "category": "Cyber incident",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review affected services, dependencies and relevant security controls.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/cyber-attacks/simpology-loanapp-cyberattack-restoration-delay/"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-a92c1db53e93cef7e4",
+      "title": "Mistral AI Discloses Breach of Vibe Sandboxes That May Have Exposed Customer Code",
+      "organization": "",
+      "date": "2026-12-28",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/mistral-ai-vibe-sandbox-breach-customer-code-secrets/"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-c9236509423e6aa4a4",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "organization": "",
+      "date": "2026-12-28",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-ae7e46dbea821d3fb7",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "organization": "",
+      "date": "2026-12-26",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-3b4fb44568d620cd33",
+      "title": "WhiteArmor Ransomware Group Claims 34GB Thrustmaster Data Theft, Demands $2 Million",
+      "organization": "",
+      "date": "2026-12-31",
+      "category": "Ransomware claim",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Monitor for confirmation and assess possible supplier disruption. Scope remains unverified.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim/"
+        }
+      ],
+      "score": 66
+    },
+    {
+      "id": "rss-051b920a557d2ddd92",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+        }
+      ],
+      "score": 61
+    },
+    {
+      "id": "rss-81238f7129429a4fed",
+      "title": "Ansible Galaxy Breach Exposed Administrator Credentials and GitHub Tokens, Researchers Say",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/ansible-galaxy-zero-day-breach-credentials-github-tokens/"
+        }
+      ],
+      "score": 61
+    },
+    {
+      "id": "rss-fcefd9a3dd7ae26d76",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+      ],
+      "score": 61
+    },
+    {
+      "id": "rss-b97a730f8d6781eedd",
+      "title": "Brain Cipher Claims It Stole 315GB of TDK European Operations Data",
+      "organization": "",
+      "date": "2026-12-31",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/tdk-brain-cipher-alleged-european-data-theft/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-161b5d15bff85aafb4",
+      "title": "New Extortion Group CuckLeaks Claims Sotheby’s Client Data Leak",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Ransomware claim",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Monitor for confirmation and assess possible supplier disruption. Scope remains unverified.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/sothebys-cuckleaks-alleged-client-data-leak/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-46b73af967ff33408b",
+      "title": "OBSOFT Claims CommonSpirit Health Patient Data Theft and Database Disruption",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/commonspirit-health-obsoft-ransomware-claim/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-64488dc239751340b3",
+      "title": "Qilin Ransomware Group Claims National Beverage, Maker of LaCroix, on Leak Site",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Ransomware claim",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Monitor for confirmation and assess possible supplier disruption. Scope remains unverified.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/national-beverage-qilin-ransomware-leak-site-claim/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-737be4cc3c60cdd7b0",
+      "title": "Rhysida Claims Waller County Sheriff’s Office Data Theft, Auctions Alleged 911 and Jail Records",
+      "organization": "",
+      "date": "2026-12-30",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/waller-county-sheriff-rhysida-ransomware-claim/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-4021351bc6f2223716",
+      "title": "Falcon Claims Chewy Data Theft and Sets January 3 Deadline",
+      "organization": "",
+      "date": "2026-12-29",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/falcon-claims-chewy-data-theft/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-503ad86f51c5994080",
+      "title": "Rhysida Claims It Is Selling University Hospitals Data After Confirmed Research Data Breach",
+      "organization": "",
+      "date": "2026-12-29",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/rhysida-claims-selling-university-hospitals-data/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-d498d4a610461b8bae",
+      "title": "Rhysida Claims Quinault Indian Nation Data Theft, Auctions Alleged 1.25 TB Archive",
+      "organization": "",
+      "date": "2026-12-29",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/quinault-indian-nation-rhysida-ransomware-claim/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-1f50aa48446fd8d637",
+      "title": "GC Biopharma Confirms Document Leak After INC Ransom Claims 1.72TB Data Theft",
+      "organization": "",
+      "date": "2026-12-28",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/gc-biopharma-confirms-document-leak-inc-ransom-claim/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-63c2a8ed4edbf2788a",
+      "title": "Wasp Lists 17 Alleged Victims as Lausanne Confirms Cyberattack",
+      "organization": "",
+      "date": "2026-12-28",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/wasp-ransomware-17-victims-lausanne-fronius/"
+        }
+      ],
+      "score": 50
+    },
+    {
+      "id": "rss-a3075f3dd38118958b",
+      "title": "Hyflock Claims It Published Part of Allegedly Stolen Samsung Data",
+      "organization": "",
+      "date": "2026-12-28",
+      "category": "Data breach",
+      "status": "Unverified claim",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 0
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/ransomware/hyflock-claims-published-part-samsung-data/"
+        }
+      ],
+      "score": 50
     }
   ]
 }
