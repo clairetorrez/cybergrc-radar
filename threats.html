@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Threat Intelligence | CyberGRC Radar</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/threats.css">
+<script src="/threats.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div class="nav">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">◉</span> Cyber<span>GRC</span> Radar</a>
+    <nav aria-label="Main navigation"><a href="/">Explore</a><a href="/threats.html" aria-current="page">Threat Intel</a></nav>
+  </div>
+</header>
+<main>
+  <div class="intro">
+    <h1>Threat intelligence</h1>
+    <p>Material cyber incidents and exploited vulnerabilities, ranked by business significance.</p>
+    <div id="freshness" class="muted" aria-live="polite">Loading feed…</div>
+  </div>
+  <div class="filters" role="search">
+    <label class="search"><span class="sr-only">Search threats</span><input id="search" type="search" placeholder="Search companies, incidents or CVEs"></label>
+    <label><span class="sr-only">Incident type</span><select id="category"><option value="">All incident types</option><option>Data breach</option><option>Exploited vulnerability</option><option>Vulnerability</option><option>Ransomware</option><option>Ransomware claim</option><option>Cyber incident</option></select></label>
+    <label><span class="sr-only">Verification status</span><select id="status"><option value="">All statuses</option><option>Confirmed</option><option>Reported</option><option>Unverified claim</option></select></label>
+    <label><span class="sr-only">Time range</span><select id="days"><option value="14">Past 14 days</option><option value="30">Past 30 days</option><option value="7">Past 7 days</option></select></label>
+    <label><span class="sr-only">Sort by</span><select id="sort"><option value="significance">Significance</option><option value="recent">Most recent</option></select></label>
+  </div>
+  <section aria-label="Threat reports">
+    <div class="list-top"><span id="count" aria-live="polite"></span><details class="method"><summary>How ranking works</summary><div><strong>Significance, not CVSS.</strong><p>Potential business impact (40), breadth of exposure (30), urgency (20) and strength of evidence (10). Scores reflect the report and do not establish your organization's actual risk. Confirmed means a vendor or authoritative agency confirmed the incident or exploitation; reported means independent reporting; unverified claims remain allegations.</p></div></details></div>
+    <div id="list" class="list" aria-live="polite"><p class="empty">Loading reports…</p></div>
+    <button type="button" id="more" class="more" hidden>Show more reports</button>
+  </section>
+</main>
+<footer>CyberGRC Radar <span>Independent source-linked intelligence</span></footer>
+</body>
+</html>

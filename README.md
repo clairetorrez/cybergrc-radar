@@ -18,6 +18,12 @@ The normal schedule is 8:17 AM Pacific. GitHub may delay scheduled jobs.
 
 The 2026 Black Friday collection also refreshes from the [v3nomtech CC0 deal feed](https://github.com/v3nomtech/infosec-cert-black-friday-2026) during the daily workflow. Entries marked vendor-confirmed join the catalog without duplicating Radar listings. Community reports and vendors with no announced sale appear separately in the collection. The home page band ends after Cyber Monday, and listings with later published deadlines remain available. Deals with no end date leave the active catalog after Cyber Monday without implying the vendor ended the sale.
 
+## Threat intelligence
+
+The Threat Intel page ranks recent cyber incidents by potential business impact (40), exposure scope (30), urgency (20), and strength of evidence (10). Significance is a triage signal, not a CVSS score or proof of compromise. The page defaults to the past 14 days and supports a 30-day history, search, type and verification filters.
+
+An independent GitHub Actions workflow runs every four hours, collecting selected editorial RSS sources plus the CISA KEV catalog. It merges overlapping reports, preserves source links and keeps recent curated entries. Automated news reports are not labeled confirmed; curated primary notices and CISA KEV entries may be. Unverified actor claims are labeled separately. Source failures are reported, and the last snapshot is retained if every source fails. GitHub may delay scheduled refreshes. The ranking is heuristic and does not exhaustively cover every incident.
+
 ## Files
 
 - `index.html`: frontend, search, filters and Best Deals Today section.

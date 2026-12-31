@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cisa-kev-2026-12-30",
+    "title": "Eight exploited flaws added to CISA's catalog",
+    "organization": "Trellix, VMware, PaperCut",
+    "date": "2026-12-30",
+    "category": "Exploited vulnerability",
+    "status": "Confirmed",
+    "summary": "CISA added eight flaws affecting endpoint security, virtualization and print management products based on evidence of exploitation.",
+    "impact": "Check exposed management systems, patch priorities and evidence of possible compromise.",
+    "factors": {"impact": 38, "scope": 28, "urgency": 20, "confidence": 10},
+    "cves": ["CVE-2026-13403","CVE-2026-94182","CVE-2026-107101","CVE-2026-107105","CVE-2026-149566","CVE-2026-160616","CVE-2026-160618","CVE-2026-160619"],
+    "aliases": [["trellix","papercut","cisa"]],
+    "sources": [{"name":"CISA bulletin","url":"https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4380ca4"},{"name":"CISA KEV","url":"https://www.cisa.gov/known-exploited-vulnerabilities-catalog"}]
+  },
+  {
+    "id": "citrix-xenmobile-2026-12",
+    "title": "Citrix reports exploitation of endpoint management flaw",
+    "organization": "Citrix",
+    "date": "2026-12-28",
+    "category": "Exploited vulnerability",
+    "status": "Confirmed",
+    "summary": "Citrix observed exploitation on unmitigated XenMobile servers. The company says it remediated its managed cloud service.",
+    "impact": "Review self-hosted endpoint management exposure, remediation evidence and supplier incident communications.",
+    "factors": {"impact": 37, "scope": 26, "urgency": 20, "confidence": 10},
+    "cves": ["CVE-2026-90436"],
+    "aliases": [["citrix","xenmobile"],["citrix","endpoint management"]],
+    "sources": [{"name":"Citrix advisory","url":"https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"}]
+  },
+  {
+    "id": "apple-ios-2026-12",
+    "title": "Researchers report attempts to weaponize iOS flaws",
+    "organization": "Apple iOS",
+    "date": "2026-12-31",
+    "category": "Exploited vulnerability",
+    "status": "Reported",
+    "summary": "Researchers told Reuters that attackers were testing code combining recently disclosed iOS vulnerabilities. Broad compromise has not been established.",
+    "impact": "Review mobile device patch compliance and identity/session protection for exposed users.",
+    "factors": {"impact": 36, "scope": 28, "urgency": 19, "confidence": 6},
+    "aliases": [["ios","d0wnp0ur"],["ios","weaponize"],["ios","weaponise"]],
+    "sources": [{"name":"Reuters","url":"https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"},{"name":"Apple security release","url":"https://support.apple.com/en-us/150281"}]
+  },
+  {
+    "id": "google-gemini-2026-12",
+    "title": "Google confirms Gemini model code theft",
+    "organization": "Google",
+    "date": "2026-12-29",
+    "category": "Data breach",
+    "status": "Confirmed",
+    "summary": "Google disclosed unauthorized access to a cloud testing environment and theft of code from two available Gemini models. It found no signs of customer or training data access.",
+    "impact": "Review AI development environment segregation, workforce identity controls and protection of model intellectual property.",
+    "factors": {"impact": 36, "scope": 26, "urgency": 14, "confidence": 10},
+    "aliases": [["google","gemini","stole"],["google","gemini","code"],["google","gemini","breach"]],
+    "sources": [{"name":"Google disclosure","url":"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"}]
+  },
+  {
+    "id": "zoho-2026-12",
+    "title": "Zoho confirms customer contact information theft",
+    "organization": "Zoho",
+    "date": "2026-12-30",
+    "category": "Data breach",
+    "status": "Confirmed",
+    "summary": "Compromised employee accounts exposed customer contact and commercial interaction records. Zoho says application data and customer credentials were unaffected.",
+    "impact": "Review supplier communications, social-engineering controls and payment-change verification.",
+    "factors": {"impact": 31, "scope": 25, "urgency": 15, "confidence": 10},
+    "aliases": [["zoho","breach"],["zoho","customer","theft"],["zoho","customer","stole"]],
+    "sources": [{"name":"Zoho disclosure","url":"https://www.zoho.com/blog/general/security-notice.html"},{"name":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"}]
+  },
+  {
+    "id": "apple-safepay-2026-12",
+    "title": "SafePay claims theft of Apple engineering documents",
+    "organization": "Apple",
+    "date": "2026-12-21",
+    "category": "Ransomware claim",
+    "status": "Unverified claim",
+    "summary": "SafePay alleges it acquired internal product designs and more than 5,000 engineering records. Apple has not publicly confirmed the claim; customer-data exposure is not established.",
+    "impact": "Monitor for vendor confirmation and assess potential intellectual property and supplier exposure without assuming customer compromise.",
+    "factors": {"impact": 35, "scope": 27, "urgency": 13, "confidence": 0},
+    "aliases": [["apple","safepay"],["apple","ransomware","design"]],
+    "sources": [{"name":"AppleInsider","url":"https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid"},{"name":"BreachNews","url":"https://breachnews.com/ransomware/safepay-ransomware-group-claims-theft-of-confidential-apple-product-designs-and-5000-radar-records/"}]
+  }
+]
