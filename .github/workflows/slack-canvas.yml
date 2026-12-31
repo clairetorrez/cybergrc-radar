@@ -1,0 +1,72 @@
+name: Publish Slack threat intelligence canvas
+on:
+  workflow_run:
+    workflows: ["Refresh threat intelligence"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Preview, publish, or force a re-publish"
+        type: choice
+        options:
+          - preview
+          - publish
+          - force
+        default: preview
+permissions:
+  contents: read
+concurrency:
+  group: grc-threat-intelligence-canvas
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: ${{ github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.mode == 'preview' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Preview ranked briefing without Slack access
+        run: python3 scripts/publish_slack_canvas.py --preview >> "$GITHUB_STEP_SUMMARY"
+  publish:
+    if: ${{ vars.SLACK_CANVAS_ENABLED == 'true' && ((github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && (inputs.mode == 'publish' || inputs.mode == 'force'))) }}
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Validate Canvas publisher
+        run: python3 -m unittest discover -s tests -p 'test_publish_slack_canvas.py' -v
+      - name: Update dedicated Canvas in place
+        env:
+          SLACK_CANVAS_ENABLED: ${{ vars.SLACK_CANVAS_ENABLED }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CANVAS_ID: ${{ secrets.SLACK_CANVAS_ID }}
+          PUBLISH_MODE: ${{ inputs.mode || 'publish' }}
+        run: |
+          if [ "$PUBLISH_MODE" = force ]; then
+            python3 scripts/publish_slack_canvas.py --force
+          else
+            python3 scripts/publish_slack_canvas.py
+          fi
+      - name: Record successful content fingerprint
+        run: |
+          if [ ! -f data/slack_canvas_state.json ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/slack_canvas_state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Record intelligence publication state [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            git rebase origin/main
+          done
+          exit 1

@@ -1,0 +1,16 @@
+display_information:
+  name: GRC Threat Intelligence
+  description: Maintains an in-place, source-linked threat intelligence briefing.
+  background_color: "#24394A"
+features:
+  bot_user:
+    display_name: GRC Threat Intelligence
+    always_online: false
+oauth_config:
+  scopes:
+    bot:
+      - canvases:write
+settings:
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false
