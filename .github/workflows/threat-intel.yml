@@ -25,7 +25,9 @@ jobs:
             git reset --hard origin/main
             python3 scripts/update_threats.py
             python3 -m json.tool data/threat_intel.json > /dev/null
-            git add data/threat_intel.json
+            python3 scripts/update_threat_rss.py
+            python3 -c 'import xml.etree.ElementTree as ET; ET.parse("threat-intel.xml")'
+            git add data/threat_intel.json threat-intel.xml
             if git diff --cached --quiet; then exit 0; fi
             git commit -m "Refresh threat intelligence [skip ci]"
             if git push origin HEAD:main; then exit 0; fi

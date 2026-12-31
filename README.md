@@ -24,6 +24,8 @@ The Threat Intel page ranks recent cyber incidents by potential business impact 
 
 An independent GitHub Actions workflow runs every four hours, collecting selected editorial RSS sources plus the CISA KEV catalog. It merges overlapping reports, preserves source links and keeps recent curated entries. Automated news reports are not labeled confirmed; curated primary notices and CISA KEV entries may be. Unverified actor claims are labeled separately. Source failures are reported, and the last snapshot is retained if every source fails. GitHub may delay scheduled refreshes. The ranking is heuristic and does not exhaustively cover every incident.
 
+The public RSS feed at https://cybergrc-radar.vercel.app/threat-intel.xml contains a single daily briefing of up to five recent confirmed or reported incidents, with source links and GRC implications. The first successful scheduled refresh after 8 AM Pacific publishes the briefing; later refreshes that day leave its GUID and publication date unchanged. A failed or stale refresh does not issue a new briefing. Subscribe only in a dedicated opt-in Slack channel or an individual RSS reader. The full website continues to refresh every four hours.
+
 ## Files
 
 - `index.html`: frontend, search, filters and Best Deals Today section.
