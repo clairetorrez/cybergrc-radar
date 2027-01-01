@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sourcesChecked": 5,
   "sourcesTotal": 5,
   "items": [
@@ -197,14 +197,14 @@
       "score": 86
     },
     {
-      "id": "kev-09978038c9b6e982f3",
-      "title": "Ping Identity: 1 known exploited vulnerability",
-      "organization": "Ping Identity",
-      "date": "2026-12-17",
+      "id": "kev-6fc93ed3caffe82ff5",
+      "title": "Apple: 1 known exploited vulnerability",
+      "organization": "Apple",
+      "date": "2026-12-22",
       "category": "Exploited vulnerability",
       "status": "Confirmed",
-      "summary": "CISA added PingAM to its known exploited vulnerabilities catalog. CVE-2026-133146.",
-      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2026-12-20 (where applicable).",
+      "summary": "CISA added iOS and iPadOS to its known exploited vulnerabilities catalog. CVE-2026-145459.",
+      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2026-12-25 (where applicable).",
       "factors": {
         "impact": 30,
         "scope": 25,
@@ -212,16 +212,20 @@
         "confidence": 10
       },
       "cves": [
-        "CVE-2026-133146"
+        "CVE-2026-145459"
       ],
       "sources": [
         {
           "name": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146"
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459"
         },
         {
           "name": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459"
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442"
+        },
+        {
+          "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146"
         },
         {
           "name": "CISA KEV",
@@ -230,10 +234,6 @@
         {
           "name": "CISA KEV",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754"
-        },
-        {
-          "name": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442"
         }
       ],
       "score": 85
@@ -660,6 +660,54 @@
         }
       ],
       "score": 72
+    },
+    {
+      "id": "rss-64e59c38ea92d225e6",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "organization": "",
+      "date": "2027-01-01",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        }
+      ],
+      "score": 67
+    },
+    {
+      "id": "rss-98d3e29258be9eeca9",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "organization": "",
+      "date": "2027-01-01",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 24,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        }
+      ],
+      "score": 67
     },
     {
       "id": "rss-58c9aaacdb16caa325",
