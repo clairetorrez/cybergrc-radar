@@ -365,10 +365,10 @@
       "score": 81
     },
     {
-      "id": "rss-dfc2bca2489a669a86",
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "id": "rss-93b0b7217b2b83feab",
+      "title": "ZeroTier Urges Users to Rebuild Networks After Breach Traced to Suspected Zero-Day",
       "organization": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "category": "Data breach",
       "status": "Reported",
       "summary": "",
@@ -381,6 +381,10 @@
       },
       "cves": [],
       "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/zerotier-breach-suspected-zero-day/"
+        },
         {
           "name": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
@@ -540,6 +544,54 @@
         }
       ],
       "score": 75
+    },
+    {
+      "id": "rss-8810aaa2e7e1084842",
+      "title": "Zapier Confirms Breach Exposed Customer Records, Warns Deleted Zaps May Hold Exposed Credentials",
+      "organization": "",
+      "date": "2027-01-01",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/zapier-looker-data-breach-api-keys/"
+        }
+      ],
+      "score": 72
+    },
+    {
+      "id": "rss-925deed7f15b05eb9c",
+      "title": "Vail Resorts Data Breach Exposed 8.9 Million Email Addresses After Inception Leak",
+      "organization": "",
+      "date": "2027-01-01",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/vail-resorts-data-breach-8-9-million-inception/"
+        }
+      ],
+      "score": 72
     },
     {
       "id": "rss-58bff2b7022783af72",
@@ -705,6 +757,10 @@
         {
           "name": "The Hacker News",
           "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        },
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/foxit-admin-console-breach-entra-secrets/"
         }
       ],
       "score": 67
@@ -950,6 +1006,34 @@
       "score": 66
     },
     {
+      "id": "rss-4857836f287846ddf1",
+      "title": "Apache Software Foundation Replaces Credentials After Breach Through Public Syncope Demo",
+      "organization": "",
+      "date": "2027-01-01",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 14,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/apache-software-foundation-syncope-breach/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+      ],
+      "score": 61
+    },
+    {
       "id": "rss-051b920a557d2ddd92",
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "organization": "",
@@ -993,30 +1077,6 @@
         {
           "name": "BreachNews",
           "url": "https://breachnews.com/breaches/ansible-galaxy-zero-day-breach-credentials-github-tokens/"
-        }
-      ],
-      "score": 61
-    },
-    {
-      "id": "rss-fcefd9a3dd7ae26d76",
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "organization": "",
-      "date": "2026-12-30",
-      "category": "Data breach",
-      "status": "Reported",
-      "summary": "",
-      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
-      "factors": {
-        "impact": 29,
-        "scope": 14,
-        "urgency": 12,
-        "confidence": 6
-      },
-      "cves": [],
-      "sources": [
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
         }
       ],
       "score": 61
