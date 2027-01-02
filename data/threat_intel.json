@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "sourcesChecked": 5,
   "sourcesTotal": 5,
   "items": [
@@ -467,31 +467,12 @@
         },
         {
           "name": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615"
+        },
+        {
+          "name": "CISA KEV",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261"
-        }
-      ],
-      "score": 78
-    },
-    {
-      "id": "kev-19e74793715c3c5df6",
-      "title": "Acronis: 2 known exploited vulnerabilities",
-      "organization": "Acronis",
-      "date": "2026-12-18",
-      "category": "Exploited vulnerability",
-      "status": "Confirmed",
-      "summary": "CISA added Acronis Backup to its known exploited vulnerabilities catalog. CVE-2026-152070, CVE-2026-152079.",
-      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2027-01-01 (where applicable).",
-      "factors": {
-        "impact": 30,
-        "scope": 18,
-        "urgency": 20,
-        "confidence": 10
-      },
-      "cves": [
-        "CVE-2026-152070",
-        "CVE-2026-152079"
-      ],
-      "sources": [
+        },
         {
           "name": "CISA KEV",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070"
@@ -499,10 +480,33 @@
         {
           "name": "CISA KEV",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441"
-        },
+        }
+      ],
+      "score": 78
+    },
+    {
+      "id": "kev-31b51d5e09167e52b1",
+      "title": "Quantum: 2 known exploited vulnerabilities",
+      "organization": "Quantum",
+      "date": "2026-12-23",
+      "category": "Exploited vulnerability",
+      "status": "Confirmed",
+      "summary": "CISA added CatDV to its known exploited vulnerabilities catalog. CVE-2026-156441, CVE-2026-156442.",
+      "impact": "Review affected assets and remediation evidence. CISA catalog due date: 2026-12-26 (where applicable).",
+      "factors": {
+        "impact": 30,
+        "scope": 18,
+        "urgency": 20,
+        "confidence": 10
+      },
+      "cves": [
+        "CVE-2026-156441",
+        "CVE-2026-156442"
+      ],
+      "sources": [
         {
           "name": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615"
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441"
         }
       ],
       "score": 78
@@ -544,6 +548,30 @@
         }
       ],
       "score": 75
+    },
+    {
+      "id": "rss-4ef30ef80cc2abed80",
+      "title": "Lithuania Confirms Hackers Stole Data on 2.9 Million E-Government Users in Rapid New Year’s Eve Attack",
+      "organization": "",
+      "date": "2027-01-01",
+      "category": "Data breach",
+      "status": "Reported",
+      "summary": "",
+      "impact": "Review third-party exposure and determine whether customer, workforce or business records are affected.",
+      "factors": {
+        "impact": 29,
+        "scope": 25,
+        "urgency": 12,
+        "confidence": 6
+      },
+      "cves": [],
+      "sources": [
+        {
+          "name": "BreachNews",
+          "url": "https://breachnews.com/breaches/lithuania-e-government-data-breach/"
+        }
+      ],
+      "score": 72
     },
     {
       "id": "rss-8810aaa2e7e1084842",
